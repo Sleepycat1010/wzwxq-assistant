@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetchedAt": "2026-11-30T01:19:10.646Z",
+    "fetchedAt": "2026-12-01T08:57:28.443Z",
     "source": "腾讯王者万象棋官方 CDN（营地/官网）",
     "sourceUrls": {
       "heroes": "https://game.gtimg.cn/images/amside/ide_timer/589094_oscard_new_1.js",
@@ -602,10 +602,10 @@
         "desc": "夺取\n开团：场上每有1名已觉醒英雄，攻击速度+30%。"
       },
       "relatedCards": [
-        "控魂",
-        "箭雨",
         "摄人心魄",
-        "旋刃"
+        "旋刃",
+        "箭雨",
+        "控魂"
       ]
     },
     {
@@ -983,8 +983,8 @@
         "desc": "夺取\n每当3阶及以下英雄合成时，与其同阶的英雄等级+2。"
       },
       "relatedCards": [
-        "控魂",
-        "摄人心魄"
+        "摄人心魄",
+        "控魂"
       ]
     },
     {
@@ -1148,7 +1148,7 @@
       "name": "瑶",
       "type": 1,
       "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_cardhero_kamian_auto/a4135927773be59e539faa1b86bb22ba.png",
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_cardhero_kamian_auto/e9a102386760b07c962595496b885f7b.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_hero_touxiang_auto/906a48992c7228914777dfe4efcfa434.png",
       "desc": "开团：自身的首件普通装备分享给随机3名友方英雄（持续15秒）。",
       "relationId": 321,
@@ -1157,7 +1157,7 @@
       "effectTypeDesc": "",
       "evolution": {
         "name": "瑶",
-        "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_cardhero_kamian_auto/a4135927773be59e539faa1b86bb22ba.png",
+        "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_cardhero_kamian_auto/e9a102386760b07c962595496b885f7b.png",
         "desc": "开团：自身的首件普通装备分享给随机3名友方英雄。"
       },
       "relatedCards": []
@@ -1319,8 +1319,8 @@
         "desc": "每当你拥有牺牲效果的英雄阵亡时，李信临时等级+14。"
       },
       "relatedCards": [
-        "河洛来客",
-        "献祭之赐"
+        "献祭之赐",
+        "河洛来客"
       ]
     },
     {
@@ -1341,8 +1341,8 @@
         "desc": "闪现\n古币牌会额外提供8临时等级。若目标为李白，该临时等级会额外+6。"
       },
       "relatedCards": [
-        "逐星",
-        "千金换酒"
+        "千金换酒",
+        "逐星"
       ]
     },
     {
@@ -1403,10 +1403,10 @@
         "desc": "闪现，夺取\n整备：拥有闪现效果的英雄等级+4。"
       },
       "relatedCards": [
-        "控魂",
+        "摄人心魄",
         "宝盒",
         "身外身",
-        "摄人心魄"
+        "控魂"
       ]
     },
     {
@@ -3347,8 +3347,8 @@
       "name": "零钱兑换",
       "type": 6,
       "quality": 2,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/1b937e4a750873f3cb13cee21add1cbb.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/1b937e4a750873f3cb13cee21add1cbb.png",
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/7ad5455a42af9f66f72a4aa4b0bc7ad5.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/7ad5455a42af9f66f72a4aa4b0bc7ad5.png",
       "desc": "你获得的古币会自动兑换为2张无法提供等级的破损古币，精致古币则兑换为4张。",
       "relationId": 0,
       "relationName": null
