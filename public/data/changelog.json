@@ -1,5 +1,1791 @@
 [
   {
+    "version": "2026-12-10",
+    "date": "2026-12-10",
+    "title": "官方数据更新",
+    "summary": {
+      "added": {
+        "heroes": 22,
+        "equipments": 24,
+        "effectCards": 24,
+        "talents": 50,
+        "lords": 1
+      },
+      "removed": {
+        "heroes": 9,
+        "equipments": 1,
+        "effectCards": 4,
+        "talents": 20
+      },
+      "changed": {
+        "heroes": 17,
+        "equipments": 68,
+        "effectCards": 9,
+        "talents": 44
+      }
+    },
+    "changes": [
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "桑启",
+        "id": "5341"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "妲己",
+        "id": "1091"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "叛誓者·牛魔",
+        "id": "1011681"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "后羿",
+        "id": "1691"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "真假女帝·武则天",
+        "id": "1011361"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "初遇神明·梦奇",
+        "id": "1011981"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "王昭君",
+        "id": "1521"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "无忧猛士·猪八戒",
+        "id": "1015111"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "神巫·云中神君",
+        "id": "1015061"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "金蝉",
+        "id": "5401"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "哪吒",
+        "id": "1801"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "嫦娥",
+        "id": "5151"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "杨戬",
+        "id": "1781"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "暃",
+        "id": "5421"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "宫本武藏",
+        "id": "5301"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "永不失约·百里守约",
+        "id": "1011961"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "盘古",
+        "id": "5291"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "赎罪之焰·太乙真人",
+        "id": "1011861"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "最初的神职者·姜子牙",
+        "id": "1011481"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "齐天大圣·孙悟空",
+        "id": "1011671"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "女娲",
+        "id": "1791"
+      },
+      {
+        "cat": "heroes",
+        "type": "added",
+        "name": "伽罗",
+        "id": "5081"
+      },
+      {
+        "cat": "heroes",
+        "type": "removed",
+        "name": "牛魔",
+        "id": "1681"
+      },
+      {
+        "cat": "heroes",
+        "type": "removed",
+        "name": "梦奇",
+        "id": "1981"
+      },
+      {
+        "cat": "heroes",
+        "type": "removed",
+        "name": "百里守约",
+        "id": "1961"
+      },
+      {
+        "cat": "heroes",
+        "type": "removed",
+        "name": "云中君",
+        "id": "5061"
+      },
+      {
+        "cat": "heroes",
+        "type": "removed",
+        "name": "猪八戒",
+        "id": "5111"
+      },
+      {
+        "cat": "heroes",
+        "type": "removed",
+        "name": "太乙真人",
+        "id": "1861"
+      },
+      {
+        "cat": "heroes",
+        "type": "removed",
+        "name": "孙悟空",
+        "id": "1671"
+      },
+      {
+        "cat": "heroes",
+        "type": "removed",
+        "name": "姜子牙",
+        "id": "1481"
+      },
+      {
+        "cat": "heroes",
+        "type": "removed",
+        "name": "武则天",
+        "id": "1361"
+      },
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "李元芳",
+        "id": "1731"
+      },
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "干将莫邪",
+        "id": "1821"
+      },
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "廉颇",
+        "id": "1051"
+      },
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "公孙离",
+        "id": "1991"
+      },
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "盾山",
+        "id": "5091"
+      },
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "墨子",
+        "id": "1081"
+      },
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "白起",
+        "id": "1201"
+      },
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "老夫子",
+        "id": "1391"
+      },
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "镜",
+        "id": "5311"
+      },
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "铠",
+        "id": "1931"
+      },
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "明世隐",
+        "id": "5011"
+      },
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "裴擒虎",
+        "id": "5021"
+      },
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "李白",
+        "id": "1311"
+      },
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "嬴政",
+        "id": "1101"
+      },
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "海月",
+        "id": "5211"
+      },
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "李信",
+        "id": "5071"
+      },
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "鲁班七号",
+        "id": "1121"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "剃魂利爪",
+        "id": "643806"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "机关匣",
+        "id": "7542"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "星源星徽",
+        "id": "41126"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "星源合金盾",
+        "id": "41127"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "火焰三尖枪",
+        "id": "6470111"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "汲灵宝玉",
+        "id": "6470101"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "神目宝冠",
+        "id": "6470091"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "魅狐火幡",
+        "id": "6470081"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "星源装甲",
+        "id": "41124"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "落日神弓",
+        "id": "6470071"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "摄魂珠",
+        "id": "6470061"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "玲珑丹炉",
+        "id": "6470051"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "星源狩枪",
+        "id": "41125"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "如意金箍",
+        "id": "6470041"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "肉弹装甲",
+        "id": "6470031"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "梦幻披风",
+        "id": "6470021"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "魔牛之佑",
+        "id": "6470011"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "贤者的庇护",
+        "id": "641016"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "流云之刺",
+        "id": "6365172"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "翼苍穹盾",
+        "id": "6365173"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "掠魂爪",
+        "id": "6365174"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "永冻霜羽",
+        "id": "6365175"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "苍穹王权",
+        "id": "6365176"
+      },
+      {
+        "cat": "equipments",
+        "type": "added",
+        "name": "唤鹰骨笛",
+        "id": "6365177"
+      },
+      {
+        "cat": "equipments",
+        "type": "removed",
+        "name": "御灵之纱",
+        "id": "643805"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "圣者法典",
+        "id": "643800"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "独锋",
+        "id": "643702"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "不死鸟之眼",
+        "id": "643502"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "魔律之刃",
+        "id": "643705"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "日渊",
+        "id": "641015"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "生命魔典",
+        "id": "643804"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "炽热支配者",
+        "id": "643803"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "贤者之书",
+        "id": "643802"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "法源之杯",
+        "id": "643402"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "名刀·司命",
+        "id": "643703"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "反伤重甲",
+        "id": "643604"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "近卫荣耀",
+        "id": "643603"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "极寒风暴",
+        "id": "643602"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "铸梦·逐风",
+        "id": "643304"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "无尽巨剑",
+        "id": "643103"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "制裁之剑",
+        "id": "643104"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "纯净苍穹",
+        "id": "643105"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "枯萎魔铠",
+        "id": "643601"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "魂归低语",
+        "id": "643202"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "寒霜侵袭",
+        "id": "643205"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "自然法杖",
+        "id": "643208"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "金色圣剑",
+        "id": "643207"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "影牙",
+        "id": "643301"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "破晓",
+        "id": "643302"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "凝渊",
+        "id": "641010"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "红莲炎甲",
+        "id": "643504"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "魔力洪流",
+        "id": "643401"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "余烬之拥",
+        "id": "643704"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "破茧之衣",
+        "id": "643403"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "聚灵水晶",
+        "id": "643404"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "御法斗篷",
+        "id": "643503"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "霸者重铠",
+        "id": "643501"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "断念",
+        "id": "644103"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "末世",
+        "id": "643303"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "强敌克星",
+        "id": "644112"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "梦魇之牙",
+        "id": "643206"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "灵泉法杖",
+        "id": "644004"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "破妄之刃",
+        "id": "644101"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "破阵战芒",
+        "id": "644102"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "鼓舞之戒",
+        "id": "641006"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "法潮灵杖",
+        "id": "644104"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "护命灵珠",
+        "id": "644105"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "光辉圣铠",
+        "id": "644106"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "魂祭绝刃",
+        "id": "644107"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "根源之力",
+        "id": "644108"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "魔涌莲花",
+        "id": "644109"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "魂灭灵冠",
+        "id": "644110"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "怒神项链",
+        "id": "644111"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "怒莲之刺",
+        "id": "644114"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "银莲庇佑",
+        "id": "644115"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "机器头",
+        "id": "644116"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "阿科米亚之子",
+        "id": "644117"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "套娃枪",
+        "id": "644118"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "磐石之心",
+        "id": "644119"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "三分旗帜",
+        "id": "6363182"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "驱雷",
+        "id": "644113"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "捕能手套",
+        "id": "641005"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "热血拳套",
+        "id": "641007"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "静谧之铃",
+        "id": "641009"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "盛华",
+        "id": "641014"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "青莲剑谱",
+        "id": "641021"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "分身镜",
+        "id": "641004"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "不屈意志",
+        "id": "641023"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "噬神之书",
+        "id": "643801"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "征服之剑",
+        "id": "643701"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "聚灵法杖",
+        "id": "641003"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "百锻刀",
+        "id": "641002"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "学识宝石",
+        "id": "641001"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "烽火令",
+        "id": "7093"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "磐石灵药",
+        "id": "7092"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "破损古币",
+        "id": "3110023"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "丰收时刻",
+        "id": "7554"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "屯田令",
+        "id": "7553"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "武装置换",
+        "id": "7095"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "与子同袍",
+        "id": "7550"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "登天",
+        "id": "322002"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "登云",
+        "id": "322001"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "建木征召令",
+        "id": "7548"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "灵魂回响",
+        "id": "7546"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "真火之力",
+        "id": "7549"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "灵光集市",
+        "id": "7551"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "常规武器",
+        "id": "7077"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "灵火之力",
+        "id": "7547"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "魂附武装",
+        "id": "7545"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "盟约",
+        "id": "7558"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "八方来财",
+        "id": "7555"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "珍品宝库",
+        "id": "7096"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "神兵现世",
+        "id": "7552"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "天命轮转",
+        "id": "7127"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "神明垂佑",
+        "id": "7124"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "天枢秘藏",
+        "id": "7125"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "血脉同辉",
+        "id": "7128"
+      },
+      {
+        "cat": "effectCards",
+        "type": "removed",
+        "name": "古币多多",
+        "id": "7502"
+      },
+      {
+        "cat": "effectCards",
+        "type": "removed",
+        "name": "武装之力",
+        "id": "7533"
+      },
+      {
+        "cat": "effectCards",
+        "type": "removed",
+        "name": "换帅",
+        "id": "7505"
+      },
+      {
+        "cat": "effectCards",
+        "type": "removed",
+        "name": "图腾祝福",
+        "id": "7532"
+      },
+      {
+        "cat": "effectCards",
+        "type": "changed",
+        "name": "精密协作",
+        "id": "7062"
+      },
+      {
+        "cat": "effectCards",
+        "type": "changed",
+        "name": "扶倾济弱",
+        "id": "7066"
+      },
+      {
+        "cat": "effectCards",
+        "type": "changed",
+        "name": "度命之护",
+        "id": "7525"
+      },
+      {
+        "cat": "effectCards",
+        "type": "changed",
+        "name": "远洋宝藏",
+        "id": "7529"
+      },
+      {
+        "cat": "effectCards",
+        "type": "changed",
+        "name": "夺取之术",
+        "id": "7536"
+      },
+      {
+        "cat": "effectCards",
+        "type": "changed",
+        "name": "奇谋",
+        "id": "7539"
+      },
+      {
+        "cat": "effectCards",
+        "type": "changed",
+        "name": "武装分解",
+        "id": "7089"
+      },
+      {
+        "cat": "effectCards",
+        "type": "changed",
+        "name": "众星拱月",
+        "id": "10404"
+      },
+      {
+        "cat": "effectCards",
+        "type": "changed",
+        "name": "化铁为金",
+        "id": "7113"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "闪亮出场",
+        "id": "730001"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "建木新援",
+        "id": "635047"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "领跑员",
+        "id": "730012"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "迷你胜利",
+        "id": "730011"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "等待狂飙",
+        "id": "730010"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "重磅出场",
+        "id": "730009"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "幸运装备",
+        "id": "730008"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "英雄彩蛋",
+        "id": "730007"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "人才雷达",
+        "id": "730006"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "觉醒开局",
+        "id": "730005"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "小小庇护",
+        "id": "730004"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "鸿运当头",
+        "id": "634045"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "见贤思齐",
+        "id": "634039"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "天降增幅",
+        "id": "730003"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "升级礼包",
+        "id": "730002"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "流动资产",
+        "id": "681029"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "近视眼",
+        "id": "634044"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "建木来客",
+        "id": "635048"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "建木精兵",
+        "id": "635050"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "星源之力",
+        "id": "636120"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "贤者的庇护",
+        "id": "646018"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "贪得无厌",
+        "id": "636222"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "额外负重",
+        "id": "636717"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "生态链",
+        "id": "636703"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "法相天威",
+        "id": "636701"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "回马枪",
+        "id": "636319"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "指鹿为马",
+        "id": "636421"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "神的余晖",
+        "id": "636714"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "原初之力",
+        "id": "636720"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "炮火",
+        "id": "637013"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "砰砰",
+        "id": "637017"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "建木强援",
+        "id": "635051"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "建木增援",
+        "id": "635049"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "开门见喜",
+        "id": "634047"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "魔力扭蛋",
+        "id": "740003"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "梦幻扭蛋",
+        "id": "740005"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "双黄蛋",
+        "id": "740006"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "存款扭蛋",
+        "id": "740007"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "相对扭蛋",
+        "id": "740008"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "人口扭蛋",
+        "id": "740009"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "投资扭蛋",
+        "id": "740011"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "黑市扭蛋",
+        "id": "740013"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "机械扭蛋",
+        "id": "740017"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "抉择扭蛋",
+        "id": "740018"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "胜利扭蛋",
+        "id": "740019"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "混沌扭蛋",
+        "id": "740020"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "极速扭蛋",
+        "id": "740021"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "记号扭蛋",
+        "id": "740022"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "集魂扭蛋",
+        "id": "740023"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "群星扭蛋",
+        "id": "740024"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "战争头牌",
+        "id": "681024"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "限制性进化",
+        "id": "634012"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "大买卖",
+        "id": "681027"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "崛起",
+        "id": "63700801"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "协同一致",
+        "id": "636601"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "以物易物",
+        "id": "636202"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "图腾启灵",
+        "id": "636510"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "古币翻新",
+        "id": "636209"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "生命绽放",
+        "id": "636506"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "献祭之赐",
+        "id": "636213"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "乘胜追击",
+        "id": "636413"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "卧龙威势",
+        "id": "636307"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "勇冠三军",
+        "id": "636310"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "暴君归来",
+        "id": "636220"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "身外身",
+        "id": "636604"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "兽觉",
+        "id": "637003"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "双生突袭",
+        "id": "637008"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "全域共鸣",
+        "id": "636112"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "宝盒",
+        "id": "637012"
+      },
+      {
+        "cat": "talents",
+        "type": "removed",
+        "name": "资深猎头",
+        "id": "614001"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "猪猪",
+        "id": "681009"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "干将·强化",
+        "id": "635604"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "微弱优势",
+        "id": "681021"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "破格",
+        "id": "681028"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "同路人",
+        "id": "633013"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "控能达人",
+        "id": "634021"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "强者自强",
+        "id": "634025"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "伤害转化器",
+        "id": "623007"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "超速成长",
+        "id": "635002"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "河洛来客",
+        "id": "635015"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "成年礼",
+        "id": "633018"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "能量改造",
+        "id": "636101"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "人才济济",
+        "id": "613004"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "动能灌注",
+        "id": "636115"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "传家宝",
+        "id": "636206"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "最终守卫",
+        "id": "636217"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "幸运硬币",
+        "id": "636221"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "保持进步",
+        "id": "613002"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "擂台猛虎",
+        "id": "636312"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "坚不可摧",
+        "id": "636512"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "化为熊灵",
+        "id": "636509"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "穷兵黩武",
+        "id": "636404"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "水晶穹顶",
+        "id": "636418"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "命运图腾",
+        "id": "636504"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "熊魂附甲",
+        "id": "636508"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "搏战",
+        "id": "636305"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "兄妹",
+        "id": "637001"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "共装",
+        "id": "637007"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "帝临",
+        "id": "637018"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "慕名而来",
+        "id": "638001"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "狂野帷幕",
+        "id": "638002"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "自我奉献",
+        "id": "636211"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "魂祭绝刃",
+        "id": "646007"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "魔涌莲花",
+        "id": "646009"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "古币机",
+        "id": "636204"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "鼓舞之戒",
+        "id": "646015"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "技能突破：亚瑟",
+        "id": "636118"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "核心裂痕",
+        "id": "636114"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "双重分配",
+        "id": "636108"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "强者恒强",
+        "id": "634037"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "延迟满足",
+        "id": "634014"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "全副武装",
+        "id": "633020"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "同心协力",
+        "id": "633014"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "无限进步",
+        "id": "613011"
+      },
+      {
+        "cat": "lords",
+        "type": "added",
+        "name": "太乙",
+        "id": "37"
+      }
+    ]
+  },
+  {
     "version": "2026-12-08",
     "date": "2026-12-08",
     "title": "官方数据更新",

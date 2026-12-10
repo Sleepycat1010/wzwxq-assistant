@@ -100,12 +100,12 @@
         "name": "秘技",
         "level": 1,
         "icon": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/5a4364e3ab865be844e8fc0d18b91ae9.png",
-        "desc": "触发5/4/3次怦然心动，获得1张秘技牌心之引力。",
+        "desc": "触发5次怦然心动，获得1张秘技牌心之引力。",
         "cards": [
           {
             "name": "心动节拍",
             "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/5a4364e3ab865be844e8fc0d18b91ae9.png",
-            "desc": "触发5/4/3次怦然心动，获得1张秘技牌心之引力。"
+            "desc": "触发5次怦然心动，获得1张秘技牌心之引力。"
           }
         ]
       },
@@ -113,12 +113,12 @@
         "name": "专属",
         "level": 6,
         "icon": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/d2c42bd355b98d78f554c8e540959a51.png",
-        "desc": "每回合打出的第1张效果牌会触发2次。",
+        "desc": "每回合主动打出的第1张效果牌会触发2次。",
         "cards": [
           {
             "name": "魅力无限",
             "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/d2c42bd355b98d78f554c8e540959a51.png",
-            "desc": "每回合打出的第1张效果牌会触发2次。"
+            "desc": "每回合主动打出的第1张效果牌会触发2次。"
           }
         ]
       }
@@ -309,6 +309,14 @@
         "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/49836f994c4eabc946d9607e7a8799c4.png"
       },
       {
+        "name": "翩跹馈赠",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/b8169b8a5de0d54b2a804ef7dd99ccf8.png"
+      },
+      {
+        "name": "枫之洪流",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/600eae950981f9f2919fe43888f262bf.png"
+      },
+      {
         "name": "落英汲取",
         "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/1e4913ad1ff9e80945a0dc7ca10b4c7e.png"
       },
@@ -355,14 +363,6 @@
       {
         "name": "翩跹舞步·蓄势",
         "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/c0b00ee7df8bffb4b5e6999a6d63e3e8.png"
-      },
-      {
-        "name": "枫之洪流",
-        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/600eae950981f9f2919fe43888f262bf.png"
-      },
-      {
-        "name": "翩跹馈赠",
-        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/b8169b8a5de0d54b2a804ef7dd99ccf8.png"
       }
     ],
     "placeholder": false
@@ -629,6 +629,10 @@
     ],
     "relatedCards": [
       {
+        "name": "轮指",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/d7d46e0e47e7617195e4f0cdca3569b8.png"
+      },
+      {
         "name": "惊鸿调",
         "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/d8862322ad83d823af6351224ccec495.png"
       },
@@ -643,10 +647,6 @@
       {
         "name": "扫拂",
         "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/1fd6b4dde286a6003a0bbe15f24931e1.png"
-      },
-      {
-        "name": "轮指",
-        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/d7d46e0e47e7617195e4f0cdca3569b8.png"
       }
     ],
     "placeholder": false
@@ -895,14 +895,6 @@
     ],
     "relatedCards": [
       {
-        "name": "即兴创作",
-        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/b043294fa9399767f17adef0361632fc.png"
-      },
-      {
-        "name": "灵感爆发",
-        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/f348490760bc37b603f66c711d8b0408.png"
-      },
-      {
         "name": "奇才",
         "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/2871a902d5b5c6032e34913b44c96eb5.png"
       }
@@ -969,10 +961,6 @@
     ],
     "relatedCards": [
       {
-        "name": "寒冰王座",
-        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/d94d46d5635672ca3640d08ae7d41cfc.png"
-      },
-      {
         "name": "深度冻结",
         "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/4099a8d6d427195297f84c145531ecb7.png"
       },
@@ -987,6 +975,10 @@
       {
         "name": "破冰裂变",
         "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/8f19cdead8ad38f1f80b2c8d43f47f3a.png"
+      },
+      {
+        "name": "寒冰王座",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/d94d46d5635672ca3640d08ae7d41cfc.png"
       },
       {
         "name": "冰封结晶",
@@ -1168,6 +1160,200 @@
     "placeholder": false
   },
   {
+    "id": "37",
+    "name": "太乙",
+    "type": "通用",
+    "skill": "使用技能，太乙往扭蛋机中投入1枚扭蛋币，投币时有概率触发多重投币，初始每回合拥有2次投币次数，每次拍卖后，次数+1。",
+    "talent": "技能",
+    "icon": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_haibao_auto/076e9a126e25ca105a2a774cdc7adc2a.png",
+    "avatar": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_touxiang_auto/ffdc9877dd5355c91ec87eef89f8d1b1.png",
+    "portrait": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_banshen_auto/ccba8fbdca9d9b5c1f46a4fb4916233d.png",
+    "lordId": 37,
+    "source": {
+      "platform": "王者万象棋官方（营地/官网）",
+      "author": "官方",
+      "url": "https://wxq.qq.com/",
+      "date": "",
+      "note": "官方棋手数据（技能/关联卡取自官方接口）"
+    },
+    "talents": [
+      {
+        "name": "技能",
+        "level": 1,
+        "icon": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/5eeb0c27694a4fa3a5921181c098b12d.png",
+        "desc": "使用技能，太乙往扭蛋机中投入1枚扭蛋币，投币时有概率触发多重投币，初始每回合拥有2次投币次数，每次拍卖后，次数+1。",
+        "cards": [
+          {
+            "name": "日积月累",
+            "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/5eeb0c27694a4fa3a5921181c098b12d.png",
+            "desc": "使用技能，太乙往扭蛋机中投入1枚扭蛋币，投币时有概率触发多重投币，初始每回合拥有2次投币次数，每次拍卖后，次数+1。"
+          }
+        ]
+      },
+      {
+        "name": "秘技",
+        "level": 1,
+        "icon": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/5a4364e3ab865be844e8fc0d18b91ae9.png",
+        "desc": "投入20枚扭蛋币，获得1张秘技牌超级扭蛋机。",
+        "cards": [
+          {
+            "name": "超级扭蛋机",
+            "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/5a4364e3ab865be844e8fc0d18b91ae9.png",
+            "desc": "投入20枚扭蛋币，获得1张秘技牌超级扭蛋机。"
+          }
+        ]
+      },
+      {
+        "name": "专属",
+        "level": 6,
+        "icon": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/4bdb7033f81349543fcdb90e4ed7fac4.png",
+        "desc": "立即往扭蛋机中投入15枚扭蛋币。",
+        "cards": [
+          {
+            "name": "作弊扭蛋",
+            "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/4bdb7033f81349543fcdb90e4ed7fac4.png",
+            "desc": "立即往扭蛋机中投入15枚扭蛋币。"
+          }
+        ]
+      }
+    ],
+    "relatedCards": [
+      {
+        "name": "4阶·紫色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/252008db78eb67f2f229e5d1c8fcc284.png"
+      },
+      {
+        "name": "能量·紫色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/252008db78eb67f2f229e5d1c8fcc284.png"
+      },
+      {
+        "name": "等级·蓝色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/6db5fbddee884641f52d5bfbc9012c31.png"
+      },
+      {
+        "name": "能量·蓝色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/6db5fbddee884641f52d5bfbc9012c31.png"
+      },
+      {
+        "name": "英雄牌·蓝色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/6db5fbddee884641f52d5bfbc9012c31.png"
+      },
+      {
+        "name": "超级扭蛋机",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/5e43fbed4b95e4fbee19ec95e54375d9.png"
+      },
+      {
+        "name": "刷新·紫色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/252008db78eb67f2f229e5d1c8fcc284.png"
+      },
+      {
+        "name": "经验·紫色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/252008db78eb67f2f229e5d1c8fcc284.png"
+      },
+      {
+        "name": "装备·橙色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/42b3eb737be91d74768a3d1216e4230d.png"
+      },
+      {
+        "name": "5阶·橙色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/42b3eb737be91d74768a3d1216e4230d.png"
+      },
+      {
+        "name": "能量·橙色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/42b3eb737be91d74768a3d1216e4230d.png"
+      },
+      {
+        "name": "合成·橙色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/42b3eb737be91d74768a3d1216e4230d.png"
+      },
+      {
+        "name": "等级·橙色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/42b3eb737be91d74768a3d1216e4230d.png"
+      },
+      {
+        "name": "天赋·橙色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/42b3eb737be91d74768a3d1216e4230d.png"
+      },
+      {
+        "name": "扭蛋币·橙色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/42b3eb737be91d74768a3d1216e4230d.png"
+      },
+      {
+        "name": "觉醒·金色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/fd0cc594b9a9bcac8c0cc973c1e2f3c2.png"
+      },
+      {
+        "name": "全体等级·金色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/fd0cc594b9a9bcac8c0cc973c1e2f3c2.png"
+      },
+      {
+        "name": "天赋·金色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/fd0cc594b9a9bcac8c0cc973c1e2f3c2.png"
+      },
+      {
+        "name": "特殊装备·金色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/fd0cc594b9a9bcac8c0cc973c1e2f3c2.png"
+      },
+      {
+        "name": "英雄牌·金色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/fd0cc594b9a9bcac8c0cc973c1e2f3c2.png"
+      },
+      {
+        "name": "6阶·金色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/fd0cc594b9a9bcac8c0cc973c1e2f3c2.png"
+      },
+      {
+        "name": "效果牌·金色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/fd0cc594b9a9bcac8c0cc973c1e2f3c2.png"
+      },
+      {
+        "name": "能量·金色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/fd0cc594b9a9bcac8c0cc973c1e2f3c2.png"
+      },
+      {
+        "name": "人口·金色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/fd0cc594b9a9bcac8c0cc973c1e2f3c2.png"
+      },
+      {
+        "name": "阵营英雄牌·金色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/fd0cc594b9a9bcac8c0cc973c1e2f3c2.png"
+      },
+      {
+        "name": "等级·金色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/fd0cc594b9a9bcac8c0cc973c1e2f3c2.png"
+      },
+      {
+        "name": "扭蛋币·金色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/fd0cc594b9a9bcac8c0cc973c1e2f3c2.png"
+      },
+      {
+        "name": "折扣·彩色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/e1c4d3d4778ecbe66ee8ac8b63d8a771.png"
+      },
+      {
+        "name": "等级·彩色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/e1c4d3d4778ecbe66ee8ac8b63d8a771.png"
+      },
+      {
+        "name": "全体等级·彩色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/e1c4d3d4778ecbe66ee8ac8b63d8a771.png"
+      },
+      {
+        "name": "人口·彩色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/e1c4d3d4778ecbe66ee8ac8b63d8a771.png"
+      },
+      {
+        "name": "法器·彩色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/e1c4d3d4778ecbe66ee8ac8b63d8a771.png"
+      },
+      {
+        "name": "专属·彩色扭蛋",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/e1c4d3d4778ecbe66ee8ac8b63d8a771.png"
+      }
+    ],
+    "placeholder": false
+  },
+  {
     "id": "38",
     "name": "孙小宾",
     "type": "通用",
@@ -1299,14 +1485,6 @@
       {
         "name": "命运馈赠",
         "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/a49203fe99b53174b76f8db4d5b13ce5.png"
-      },
-      {
-        "name": "命运馈赠·阴",
-        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/f2b0865e24f0f25ab8ab8da44c018675.png"
-      },
-      {
-        "name": "命运馈赠·阳",
-        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/44700e502eeb61664b645260be74d45e.png"
       }
     ],
     "placeholder": false
@@ -1503,8 +1681,8 @@
     ],
     "relatedCards": [
       {
-        "name": "战略决策",
-        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/b826f778a470226d3d794c31f8c324f4.png"
+        "name": "股权激励",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/77704228bea743679545578c57985bf1.png"
       },
       {
         "name": "投资增值",
@@ -1587,10 +1765,6 @@
         "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/513efd212c8e13116a3ca33d6c2ab285.png"
       },
       {
-        "name": "股权激励",
-        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/77704228bea743679545578c57985bf1.png"
-      },
-      {
         "name": "精英计划",
         "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/856f62394ffb7cb61326537d364c422e.png"
       },
@@ -1656,12 +1830,12 @@
         "name": "秘技",
         "level": 1,
         "icon": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/5a4364e3ab865be844e8fc0d18b91ae9.png",
-        "desc": "累积造成10/15/20/30点棋手伤害，获得1张秘技牌武器改造。",
+        "desc": "累积造成10/15/20/30点棋手伤害，获得1张秘技牌武器改造。每回合开始时秘技进度+1。",
         "cards": [
           {
             "name": "枪炮艺术",
             "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/5a4364e3ab865be844e8fc0d18b91ae9.png",
-            "desc": "累积造成10/15/20/30点棋手伤害，获得1张秘技牌武器改造。"
+            "desc": "累积造成10/15/20/30点棋手伤害，获得1张秘技牌武器改造。每回合开始时秘技进度+1。"
           }
         ]
       },
@@ -1669,28 +1843,20 @@
         "name": "专属",
         "level": 6,
         "icon": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/60593b2fae31599e18ad659be2cb9806.png",
-        "desc": "香香获得（己方英雄等级的总和×0.5）%的攻击力提升。",
+        "desc": "准备阶段己方英雄等级总和每有1级，香香攻击力提升0.5%。",
         "cards": [
           {
             "name": "火力全开",
             "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/60593b2fae31599e18ad659be2cb9806.png",
-            "desc": "香香获得（己方英雄等级的总和×0.5）%的攻击力提升。"
+            "desc": "准备阶段己方英雄等级总和每有1级，香香攻击力提升0.5%。"
           }
         ]
       }
     ],
     "relatedCards": [
       {
-        "name": "战术·暴击",
-        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/41d9646f44237bed3d339050c14ba47b.png"
-      },
-      {
-        "name": "贯穿弹头",
-        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/e3491cb46671e0e0c06c2275bd5bfba2.png"
-      },
-      {
-        "name": "大号弹头",
-        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/d57d0cfa8be999992283ce37215b2758.png"
+        "name": "战术·追击",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/22db03981e821c25eabc55b5059ce7b4.png"
       },
       {
         "name": "武器改造",
@@ -1721,10 +1887,6 @@
         "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/9d8193a31def785e02007b32df229277.png"
       },
       {
-        "name": "战术·追击",
-        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/22db03981e821c25eabc55b5059ce7b4.png"
-      },
-      {
         "name": "战术·蓄势",
         "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/ada4ef5fdaa6874b73ea011eb7a20ceb.png"
       },
@@ -1735,10 +1897,6 @@
       {
         "name": "战术·列阵",
         "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/bdcb82f766a809665c2345de01e31aba.png"
-      },
-      {
-        "name": "战术·痛击",
-        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/9e49321376ed010e4a339b93d85d8add.png"
       },
       {
         "name": "额外弹匣",
@@ -1773,6 +1931,18 @@
         "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/bb7596b751e0672e649dbb5d6fb045ff.png"
       },
       {
+        "name": "贯穿弹头",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/e3491cb46671e0e0c06c2275bd5bfba2.png"
+      },
+      {
+        "name": "大号弹头",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/d57d0cfa8be999992283ce37215b2758.png"
+      },
+      {
+        "name": "凝滞弹头",
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/927e1a6789ec20ee2b1b3e9458c55bda.png"
+      },
+      {
         "name": "歼灭补给",
         "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/09cac9886467b96b4880f7f4c7c0dd56.png"
       },
@@ -1803,10 +1973,6 @@
       {
         "name": "战术·百战",
         "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/616b7d5c87c5dca8b4a8ba5eac556d40.png"
-      },
-      {
-        "name": "凝滞弹头",
-        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/927e1a6789ec20ee2b1b3e9458c55bda.png"
       }
     ],
     "placeholder": false
@@ -2024,7 +2190,7 @@
       },
       {
         "name": "“上强度”模块",
-        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/53b98b11e45fecc33e9ec8f43450d7bc.png"
+        "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_lord_jineng_auto/201450beb330ec2c13b3f29252ee3973.png"
       },
       {
         "name": "“打扫战场”模块",
