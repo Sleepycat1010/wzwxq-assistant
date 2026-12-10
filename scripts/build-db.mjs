@@ -264,13 +264,27 @@ function tierFromUseNum(useNum, sortedNums) {
   return 'T2';
 }
 
-/** 出装思路：优先用官方 equipDesc，缺失时按每个英雄的装备反推。 */
-function buildEquipment(l) {
-  const desc = cleanDesc(l.equipDesc || '');
+/** 从文本中剔除已下架装备名（官方旧阵容文案里可能残留），只保留当前版本装备。 */
+function stripStaleEquip(text, staleNames) {
+  let out = text || '';
+  for (const name of staleNames) {
+    if (!name) continue;
+    out = out.split(name).join('');
+  }
+  return out
+    .replace(/([、，,；;])\s*(?=[、，,；;])/g, '$1')
+    .replace(/[、，,；;]\s*$/, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
+
+/** 出装思路：优先用官方 equipDesc，缺失时按每个英雄的装备反推；仅保留当前版本装备。 */
+function buildEquipment(l, equipNameSet, staleNames) {
+  const desc = stripStaleEquip(cleanDesc(l.equipDesc || ''), staleNames);
   if (!isJunkText(desc)) return desc;
   const items = [];
   for (const h of l.heroList || []) {
-    const eq = (h.equipList || []).map((e) => e.name).filter(Boolean);
+    const eq = (h.equipList || []).map((e) => e.name).filter((n) => n && equipNameSet.has(n));
     if (eq.length) items.push(`${h.name}：${eq.join('、')}`);
   }
   return items.length ? '推荐出装（按英雄）：' + items.join('；') : '';
@@ -296,7 +310,7 @@ function buildPositioning(l) {
   return '站位（按坐标反推）：' + parts.join('；');
 }
 
-async function buildLineups(heroFactionIdx) {
+async function buildLineups(heroFactionIdx, equipNameSet) {
   const all = [];
   let page = 1;
   while (page <= 30) {
@@ -308,13 +322,21 @@ async function buildLineups(heroFactionIdx) {
 
   const useNums = all.map((l) => Number(l.useNum) || 0).sort((a, b) => a - b);
 
+  // 收集官方阵容文案中出现过、但当前卡池已不存在的装备名（旧装备），用于文案清洗。
+  const staleEquipNames = new Set();
+  for (const l of all) {
+    for (const h of l.heroList || []) {
+      for (const e of h.equipList || []) if (e?.name && !equipNameSet.has(e.name)) staleEquipNames.add(e.name);
+    }
+  }
+
   const lineups = all.map((l) => {
     const heroes = (l.heroList || []).map((h) => ({
       name: h.name,
       x: h.positionX ?? null,
       z: h.positionZ ?? null,
       level: h.level ?? null,
-      equip: (h.equipList || []).map((e) => e.name).filter(Boolean),
+      equip: (h.equipList || []).map((e) => e.name).filter((n) => n && equipNameSet.has(n)),
     }));
     const recommendedLords = (l.lordList || []).map((x) => x.name);
 
@@ -354,7 +376,7 @@ async function buildLineups(heroFactionIdx) {
       tagline: cleanDesc(l.brief || '').slice(0, 60),
       strategy: cleanDesc(l.brief || ''),
       positioning: buildPositioning(l),
-      equipment: buildEquipment(l),
+      equipment: buildEquipment(l, equipNameSet, staleEquipNames),
       operations: ops,
       recommendedLords,
       useNum: Number(l.useNum) || 0,
@@ -497,9 +519,10 @@ async function main() {
   );
 
   const heroFactionIdx = buildHeroFactionIndex(heroes);
+  const equipNameSet = new Set(equipments.map((e) => e.name));
 
   console.log('[2/4] 抓取推荐阵容（分页）…');
-  const lineups = await buildLineups(heroFactionIdx);
+  const lineups = await buildLineups(heroFactionIdx, equipNameSet);
   console.log(`  推荐阵容 ${lineups.length} 套`);
 
   const meta = {
