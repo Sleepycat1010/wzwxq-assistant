@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T00:56:04.213Z",
+  "fetchedAt": "2026-12-17T22:48:27.791Z",
   "source": "腾讯王者万象棋官方 CDN（营地/官网）",
   "sourceUrls": {
     "heroes": "https://game.gtimg.cn/images/amside/ide_timer/589094_oscard_new_1.js",
@@ -13,7 +13,7 @@
     "heroes": 98,
     "talents": 295,
     "equipments": 100,
-    "effectCards": 118,
+    "effectCards": 119,
     "lords": 22,
     "factions": 7,
     "lineups": 500

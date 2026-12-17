@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-17T00:56:04.213Z",
+    "fetchedAt": "2026-12-17T22:48:27.791Z",
     "source": "腾讯王者万象棋官方 CDN（营地/官网）",
     "sourceUrls": {
       "heroes": "https://game.gtimg.cn/images/amside/ide_timer/589094_oscard_new_1.js",
@@ -14,7 +14,7 @@
       "heroes": 98,
       "talents": 295,
       "equipments": 100,
-      "effectCards": 118,
+      "effectCards": 119,
       "lords": 22,
       "factions": 7,
       "lineups": 500
@@ -700,9 +700,9 @@
       },
       "relatedCards": [
         "共装",
-        "摄人心魄",
+        "旋刃",
         "控魂",
-        "旋刃"
+        "摄人心魄"
       ]
     },
     {
@@ -801,9 +801,9 @@
         "desc": "牺牲：召唤4名与自身等级相同的玄雍士兵。"
       },
       "relatedCards": [
-        "指鹿为马",
         "巨像",
-        "升格"
+        "升格",
+        "指鹿为马"
       ]
     },
     {
@@ -843,8 +843,8 @@
         "desc": "夺取\n开团：指定【建木】英雄，获得猪八戒60%的生命值上限。"
       },
       "relatedCards": [
-        "摄人心魄",
-        "控魂"
+        "控魂",
+        "摄人心魄"
       ]
     },
     {
@@ -865,8 +865,8 @@
         "desc": "闪现，夺取\n本回合己方每施加撕裂/冻结/灼烧效果3次，所有英雄等级永久+1。"
       },
       "relatedCards": [
-        "摄人心魄",
-        "控魂"
+        "控魂",
+        "摄人心魄"
       ]
     },
     {
@@ -1410,8 +1410,8 @@
         "desc": "闪现\n古币牌会额外提供8临时等级。若目标为李白，该临时等级会额外+8。"
       },
       "relatedCards": [
-        "逐星",
-        "千金换酒"
+        "千金换酒",
+        "逐星"
       ]
     },
     {
@@ -1593,8 +1593,8 @@
       },
       "relatedCards": [
         "河洛来客",
-        "摄人心魄",
-        "控魂"
+        "控魂",
+        "摄人心魄"
       ]
     },
     {
@@ -1818,8 +1818,8 @@
         "desc": "闪现，夺取\n触发夺取效果时，指定的英雄等级+4，全体英雄等级+1。"
       },
       "relatedCards": [
-        "摄人心魄",
-        "控魂"
+        "控魂",
+        "摄人心魄"
       ]
     },
     {
@@ -1829,7 +1829,7 @@
       "quality": 5,
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_cardhero_kamian_auto/fb72a24d172c6ec19e491639974191e4.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_hero_touxiang_auto/5caf259e0361281d87ad788a53572cd0.png",
-      "desc": "神性\n每当你对女娲使用效果牌时，获得3层【女娲神力】。",
+      "desc": "神性\n每当你对女娲使用效果牌时，获得3层【女娲神力】和1法术攻击力。",
       "relationId": 322,
       "relationName": "建木",
       "cost": 3,
@@ -1837,7 +1837,7 @@
       "evolution": {
         "name": "女娲",
         "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_cardhero_kamian_auto/fb72a24d172c6ec19e491639974191e4.png",
-        "desc": "神性\n每当你对女娲使用效果牌时，获得6层【女娲神力】。"
+        "desc": "神性\n每当你对女娲使用效果牌时，获得6层【女娲神力】和2法术攻击力。"
       },
       "relatedCards": []
     },
@@ -2050,7 +2050,7 @@
       "evolution": {
         "name": "鲁班七号",
         "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_cardhero_kamian_auto/89a583dfc59104ab113f45f15a7ceb0c.png",
-        "desc": "你的英雄每合成3次，自身等级+6随机获得1张高阶战术牌。"
+        "desc": "你的英雄每合成3次，自身等级+6并随机获得1张高阶战术牌。"
       },
       "relatedCards": []
     },
@@ -3495,7 +3495,7 @@
       "quality": 2,
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/15ef91962547a15983636090bfe2fb50.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/15ef91962547a15983636090bfe2fb50.png",
-      "desc": "获得1张古币。古币只能对非【河洛】英雄主动使用：随机变成其他同阶非【河洛】英雄，等级额外+7。",
+      "desc": "获得1张古币。所有古币只能对非【河洛】英雄主动使用：随机变成其他同阶非【河洛】英雄，等级额外+7。",
       "relationId": 0,
       "relationName": "机甲"
     },
@@ -3770,7 +3770,7 @@
       "quality": 2,
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/7bd49ecad71c5e7c91495017ce3cb621.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/7bd49ecad71c5e7c91495017ce3cb621.png",
-      "desc": "战斗开始时，己方所有图腾不可被攻击且无敌，持续10秒。",
+      "desc": "战斗开始时，己方的先知、因缘、往生图腾无敌，持续10秒。",
       "relationId": 0,
       "relationName": "机甲"
     },
@@ -6463,15 +6463,15 @@
   ],
   "effectCards": [
     {
-      "id": 313001,
-      "name": "援护战术",
+      "id": 311002,
+      "name": "古币",
       "type": 2,
       "quality": 1,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/5c2639bef08a2f298a3b5291235cd630.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/f0d0f9bcd021bbd9c26710a07ba70b0e.png",
-      "desc": "转瞬\n全体【逐鹿】英雄本回合获得50（+25×战术牌打出次数，当前：75）点护盾。",
-      "relationId": 320,
-      "relationName": "逐鹿"
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/aa0b45f5b49fd75ce5bb47956d179bdb.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/aa0b45f5b49fd75ce5bb47956d179bdb.png",
+      "desc": "转瞬\n指定1名【河洛】英雄等级+2。",
+      "relationId": 319,
+      "relationName": "河洛"
     },
     {
       "id": 7051,
@@ -6518,6 +6518,17 @@
       "relationName": "通用"
     },
     {
+      "id": 7092,
+      "name": "磐石灵药",
+      "type": 2,
+      "quality": 1,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/695dff57d0c9f1cef62dbd3f16220cbf.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/4b72bee5a0542964f90dca987a3b5f60.png",
+      "desc": "转瞬\n指定1名英雄临时等级+5，且本回合获得300点护盾。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
       "id": 7087,
       "name": "惊喜补贴",
       "type": 2,
@@ -6529,15 +6540,15 @@
       "relationName": "通用"
     },
     {
-      "id": 7092,
-      "name": "磐石灵药",
+      "id": 313001,
+      "name": "援护战术",
       "type": 2,
       "quality": 1,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/695dff57d0c9f1cef62dbd3f16220cbf.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/4b72bee5a0542964f90dca987a3b5f60.png",
-      "desc": "转瞬\n指定1名英雄临时等级+5，且本回合获得300点护盾。",
-      "relationId": 0,
-      "relationName": "通用"
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/5c2639bef08a2f298a3b5291235cd630.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/f0d0f9bcd021bbd9c26710a07ba70b0e.png",
+      "desc": "转瞬\n全体【逐鹿】英雄本回合获得50（+25×战术牌打出次数，当前：75）点护盾。",
+      "relationId": 320,
+      "relationName": "逐鹿"
     },
     {
       "id": 7038,
@@ -6551,17 +6562,6 @@
       "relationName": "通用"
     },
     {
-      "id": 311002,
-      "name": "古币",
-      "type": 2,
-      "quality": 1,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/aa0b45f5b49fd75ce5bb47956d179bdb.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/aa0b45f5b49fd75ce5bb47956d179bdb.png",
-      "desc": "转瞬\n指定1名【河洛】英雄等级+2。",
-      "relationId": 319,
-      "relationName": "河洛"
-    },
-    {
       "id": 3110023,
       "name": "破损古币",
       "type": 2,
@@ -6573,15 +6573,59 @@
       "relationName": "河洛"
     },
     {
-      "id": 7052,
-      "name": "2阶英雄兑换券",
+      "id": 7554,
+      "name": "丰收时刻",
+      "type": 2,
+      "quality": 2,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/e42bf7efb05a6ab443c320147e7d7082.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/76a1f3f581c7e6cf26c47517f5f5bc5d.png",
+      "desc": "获得6能量。",
+      "relationId": 307,
+      "relationName": "无阵营"
+    },
+    {
+      "id": 307001,
+      "name": "弦音",
+      "type": 2,
+      "quality": 2,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/5f79eaff5cd561e8fec7629ae2d23a3e.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/5f79eaff5cd561e8fec7629ae2d23a3e.png",
+      "desc": "指定1名1-3阶英雄，使其觉醒进度+1。",
+      "relationId": 307,
+      "relationName": "无阵营"
+    },
+    {
+      "id": 313011,
+      "name": "推演战术",
+      "type": 2,
+      "quality": 2,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/bb13f159e9baaa0935532da1eb5f87de.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/97a8d6245a0d3a3890820790658be309.png",
+      "desc": "转瞬\n指定1名【逐鹿】英雄，使其本回合法力值上限{推演战术:-5}（每次使用此牌都会提升效果，上限20点）。",
+      "relationId": 320,
+      "relationName": "逐鹿"
+    },
+    {
+      "id": 7553,
+      "name": "屯田令",
+      "type": 2,
+      "quality": 2,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/519978fc26e198de55cebe01ccd6a43e.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/8330c8e81704913ae5dfce4f7a5283be.png",
+      "desc": "获得0能量。每持有一回合，此效果增加1能量（最多共6能量）。",
+      "relationId": 307,
+      "relationName": "无阵营"
+    },
+    {
+      "id": 7519,
+      "name": "2阶英雄",
       "type": 2,
       "quality": 2,
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/61f9b4dd0e07a0f1b86c92cecc3e1ae0.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/61f9b4dd0e07a0f1b86c92cecc3e1ae0.png",
-      "desc": "卡牌3选1（2阶英雄牌）。",
-      "relationId": 0,
-      "relationName": "通用"
+      "desc": "获得2张2阶英雄牌。",
+      "relationId": 307,
+      "relationName": "无阵营"
     },
     {
       "id": 313003,
@@ -6606,61 +6650,6 @@
       "relationName": "逐鹿"
     },
     {
-      "id": 307001,
-      "name": "弦音",
-      "type": 2,
-      "quality": 2,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/5f79eaff5cd561e8fec7629ae2d23a3e.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/5f79eaff5cd561e8fec7629ae2d23a3e.png",
-      "desc": "指定1名1-3阶英雄，使其觉醒进度+1。",
-      "relationId": 307,
-      "relationName": "无阵营"
-    },
-    {
-      "id": 7554,
-      "name": "丰收时刻",
-      "type": 2,
-      "quality": 2,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/e42bf7efb05a6ab443c320147e7d7082.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/76a1f3f581c7e6cf26c47517f5f5bc5d.png",
-      "desc": "获得6能量。",
-      "relationId": 307,
-      "relationName": "无阵营"
-    },
-    {
-      "id": 7553,
-      "name": "屯田令",
-      "type": 2,
-      "quality": 2,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/519978fc26e198de55cebe01ccd6a43e.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/8330c8e81704913ae5dfce4f7a5283be.png",
-      "desc": "获得0能量。每持有一回合，此效果增加1能量（最多共6能量）。",
-      "relationId": 307,
-      "relationName": "无阵营"
-    },
-    {
-      "id": 313011,
-      "name": "推演战术",
-      "type": 2,
-      "quality": 2,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/bb13f159e9baaa0935532da1eb5f87de.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/97a8d6245a0d3a3890820790658be309.png",
-      "desc": "转瞬\n指定1名【逐鹿】英雄，使其本回合法力值上限{推演战术:-5}（每次使用此牌都会提升效果，上限20点）。",
-      "relationId": 320,
-      "relationName": "逐鹿"
-    },
-    {
-      "id": 7519,
-      "name": "2阶英雄",
-      "type": 2,
-      "quality": 2,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/61f9b4dd0e07a0f1b86c92cecc3e1ae0.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/61f9b4dd0e07a0f1b86c92cecc3e1ae0.png",
-      "desc": "获得2张2阶英雄牌。",
-      "relationId": 307,
-      "relationName": "无阵营"
-    },
-    {
       "id": 313013,
       "name": "演练战术",
       "type": 2,
@@ -6670,6 +6659,17 @@
       "desc": "转瞬\n所有英雄等级+1。",
       "relationId": 320,
       "relationName": "逐鹿"
+    },
+    {
+      "id": 7052,
+      "name": "2阶英雄兑换券",
+      "type": 2,
+      "quality": 2,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/61f9b4dd0e07a0f1b86c92cecc3e1ae0.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/61f9b4dd0e07a0f1b86c92cecc3e1ae0.png",
+      "desc": "卡牌3选1（2阶英雄牌）。",
+      "relationId": 0,
+      "relationName": "通用"
     },
     {
       "id": 7040,
@@ -6694,59 +6694,15 @@
       "relationName": "通用"
     },
     {
-      "id": 7550,
-      "name": "与子同袍",
+      "id": 7063,
+      "name": "广纳良才",
       "type": 2,
       "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/2e71ac5117b0ca9f1add77359d48e3a7.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/966cb72af20e0ef61bc7f065f3f05a6c.png",
-      "desc": "指定1名英雄等级+4。该英雄下次阵亡时，每存活1名友方英雄，额外+1级。",
-      "relationId": 319,
-      "relationName": "河洛"
-    },
-    {
-      "id": 7511,
-      "name": "无阵营征召令",
-      "type": 2,
-      "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/3fc6eb43831093106688105e2db698b5.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/49ca77bf7ea57428fcd58df200c5ff8b.png",
-      "desc": "获得2张无阵营英雄牌。",
-      "relationId": 307,
-      "relationName": "无阵营"
-    },
-    {
-      "id": 7523,
-      "name": "图腾仪式",
-      "type": 2,
-      "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/f1fbd445602a034a0ad74a8cb2afce39.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/f1fbd445602a034a0ad74a8cb2afce39.png",
-      "desc": "随机获得1张与图腾相关的【大河流域】英雄牌。",
-      "relationId": 321,
-      "relationName": "大河流域"
-    },
-    {
-      "id": 322002,
-      "name": "登天",
-      "type": 2,
-      "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/20e67139ca7731409ebd749a67056e04.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/d3cba0e32f6b630fbe4eced29600d027.png",
-      "desc": "转瞬\n指定1名英雄等级+2，每有2名已觉醒英雄，等级额外+2。",
-      "relationId": 322,
-      "relationName": "建木"
-    },
-    {
-      "id": 322001,
-      "name": "登云",
-      "type": 2,
-      "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/ccf9653e72e3e9af25ce8061fe8aa86b.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/55af673446dfa004b4d8b329133e2b5b.png",
-      "desc": "转瞬\n指定1名英雄等级+1，每有2名已觉醒英雄，等级额外+1。",
-      "relationId": 322,
-      "relationName": "建木"
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/15eae64051f8edc32636853ffad81421.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/15eae64051f8edc32636853ffad81421.png",
+      "desc": "卡牌5选2（英雄牌）。",
+      "relationId": 0,
+      "relationName": "通用"
     },
     {
       "id": 7537,
@@ -6760,15 +6716,180 @@
       "relationName": "无阵营"
     },
     {
-      "id": 7032,
-      "name": "照影",
+      "id": 322002,
+      "name": "登天",
       "type": 2,
       "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/2fa2b7b163ec21a5e2d047cda69ff1f5.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/2fa2b7b163ec21a5e2d047cda69ff1f5.png",
-      "desc": "随机获得1张场上英雄牌。",
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/20e67139ca7731409ebd749a67056e04.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/d3cba0e32f6b630fbe4eced29600d027.png",
+      "desc": "转瞬\n指定1名英雄等级+2，每有2名已觉醒英雄，等级额外+2。",
+      "relationId": 322,
+      "relationName": "建木"
+    },
+    {
+      "id": 7074,
+      "name": "唤醒",
+      "type": 2,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/dfc34fb8b1bab312591e6719b8516565.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/dfc34fb8b1bab312591e6719b8516565.png",
+      "desc": "指定1名英雄，触发其登场效果。",
       "relationId": 0,
       "relationName": "通用"
+    },
+    {
+      "id": 7073,
+      "name": "临阵磨枪",
+      "type": 2,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/ac94acd8352d1b7fb4c567e1469bb6c2.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/ac94acd8352d1b7fb4c567e1469bb6c2.png",
+      "desc": "指定1名英雄，触发其整备效果。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 311003,
+      "name": "精致古币",
+      "type": 2,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/d6ee9c55436fe61219eeef561746e6aa.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/d6ee9c55436fe61219eeef561746e6aa.png",
+      "desc": "转瞬\n指定1名【河洛】英雄等级+4。",
+      "relationId": 319,
+      "relationName": "河洛"
+    },
+    {
+      "id": 7088,
+      "name": "超级补贴",
+      "type": 2,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/a4b2e4d9ebadf72b2b39a4d3eb10c7b7.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/a4b2e4d9ebadf72b2b39a4d3eb10c7b7.png",
+      "desc": "获得4次免费刷新。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7062,
+      "name": "精密协作",
+      "type": 2,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/be18cb15a307df277deff8f27e2e3387.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/be18cb15a307df277deff8f27e2e3387.png",
+      "desc": "指定1名英雄等级+5，随机1名英雄等级+3。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7061,
+      "name": "经典研读会",
+      "type": 2,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/64b9c504ea708990a9beb72c09648a37.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/64b9c504ea708990a9beb72c09648a37.png",
+      "desc": "获得4棋手经验。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7053,
+      "name": "3阶英雄兑换券",
+      "type": 2,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/dcacdac8afb7aaa84cc6a78d7d68d164.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/dcacdac8afb7aaa84cc6a78d7d68d164.png",
+      "desc": "卡牌3选1（3阶英雄牌）。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7550,
+      "name": "与子同袍",
+      "type": 2,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/2e71ac5117b0ca9f1add77359d48e3a7.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/966cb72af20e0ef61bc7f065f3f05a6c.png",
+      "desc": "指定1名英雄等级+4。该英雄下次阵亡时，每存活1名友方英雄，额外+1级。",
+      "relationId": 319,
+      "relationName": "河洛"
+    },
+    {
+      "id": 7548,
+      "name": "建木征召令",
+      "type": 2,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/79f2e82e9f13e5df9e616264fd198d4f.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/c2b9ccb268a90bdd30fdf5f48488019b.png",
+      "desc": "获得2张【建木】英雄牌。",
+      "relationId": 322,
+      "relationName": "建木"
+    },
+    {
+      "id": 7041,
+      "name": "遗志",
+      "type": 2,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/3f88375b5f2c3d6884f6f71f0f933438.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/3f88375b5f2c3d6884f6f71f0f933438.png",
+      "desc": "指定场上1名英雄将其移除，并转移其等级（临时等级除外）给1名随机英雄。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7546,
+      "name": "灵魂回响",
+      "type": 2,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/4aff19478cd2d387636c56ebe4d80e2b.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/5e92bb987ae7694c514625a9ffea0c56.png",
+      "desc": "随机获得1名拥有夺取的英雄。",
+      "relationId": 322,
+      "relationName": "建木"
+    },
+    {
+      "id": 7541,
+      "name": "跳级",
+      "type": 2,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/83d0e0bae8ad9a7eecbf593ad2ae62f1.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/83d0e0bae8ad9a7eecbf593ad2ae62f1.png",
+      "desc": "使1名英雄夺取阿科米亚核心至多5级。",
+      "relationId": 314,
+      "relationName": "日落海"
+    },
+    {
+      "id": 322001,
+      "name": "登云",
+      "type": 2,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/ccf9653e72e3e9af25ce8061fe8aa86b.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/55af673446dfa004b4d8b329133e2b5b.png",
+      "desc": "转瞬\n指定1名英雄等级+1，每有2名已觉醒英雄，等级额外+1。",
+      "relationId": 322,
+      "relationName": "建木"
+    },
+    {
+      "id": 7533,
+      "name": "武装之力",
+      "type": 2,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/cc53468111f5c06f9d5e11b697637a69.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/cc53468111f5c06f9d5e11b697637a69.png",
+      "desc": "所有英雄获得等同于自身装备数量的等级。",
+      "relationId": 321,
+      "relationName": "大河流域"
+    },
+    {
+      "id": 7523,
+      "name": "图腾仪式",
+      "type": 2,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/f1fbd445602a034a0ad74a8cb2afce39.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/f1fbd445602a034a0ad74a8cb2afce39.png",
+      "desc": "随机获得1张与图腾相关的【大河流域】英雄牌。",
+      "relationId": 321,
+      "relationName": "大河流域"
     },
     {
       "id": 7037,
@@ -6804,6 +6925,17 @@
       "relationName": "无阵营"
     },
     {
+      "id": 7511,
+      "name": "无阵营征召令",
+      "type": 2,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/3fc6eb43831093106688105e2db698b5.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/49ca77bf7ea57428fcd58df200c5ff8b.png",
+      "desc": "获得2张无阵营英雄牌。",
+      "relationId": 307,
+      "relationName": "无阵营"
+    },
+    {
       "id": 7510,
       "name": "大河流域征召令",
       "type": 2,
@@ -6815,72 +6947,6 @@
       "relationName": "大河流域"
     },
     {
-      "id": 7041,
-      "name": "遗志",
-      "type": 2,
-      "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/3f88375b5f2c3d6884f6f71f0f933438.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/3f88375b5f2c3d6884f6f71f0f933438.png",
-      "desc": "指定场上1名英雄将其移除，并转移其等级（临时等级除外）给1名随机英雄。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
-      "id": 7053,
-      "name": "3阶英雄兑换券",
-      "type": 2,
-      "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/dcacdac8afb7aaa84cc6a78d7d68d164.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/dcacdac8afb7aaa84cc6a78d7d68d164.png",
-      "desc": "卡牌3选1（3阶英雄牌）。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
-      "id": 7061,
-      "name": "经典研读会",
-      "type": 2,
-      "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/64b9c504ea708990a9beb72c09648a37.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/64b9c504ea708990a9beb72c09648a37.png",
-      "desc": "获得4棋手经验。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
-      "id": 7062,
-      "name": "精密协作",
-      "type": 2,
-      "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/be18cb15a307df277deff8f27e2e3387.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/be18cb15a307df277deff8f27e2e3387.png",
-      "desc": "指定1名英雄等级+5，随机1名英雄等级+3。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
-      "id": 311003,
-      "name": "精致古币",
-      "type": 2,
-      "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/d6ee9c55436fe61219eeef561746e6aa.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/d6ee9c55436fe61219eeef561746e6aa.png",
-      "desc": "转瞬\n指定1名【河洛】英雄等级+4。",
-      "relationId": 319,
-      "relationName": "河洛"
-    },
-    {
-      "id": 7063,
-      "name": "广纳良才",
-      "type": 2,
-      "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/15eae64051f8edc32636853ffad81421.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/15eae64051f8edc32636853ffad81421.png",
-      "desc": "卡牌5选2（英雄牌）。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
       "id": 7509,
       "name": "日落海征召令",
       "type": 2,
@@ -6890,17 +6956,6 @@
       "desc": "获得2张【日落海】英雄牌。",
       "relationId": 314,
       "relationName": "日落海"
-    },
-    {
-      "id": 7073,
-      "name": "临阵磨枪",
-      "type": 2,
-      "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/ac94acd8352d1b7fb4c567e1469bb6c2.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/ac94acd8352d1b7fb4c567e1469bb6c2.png",
-      "desc": "指定1名英雄，触发其整备效果。",
-      "relationId": 0,
-      "relationName": "通用"
     },
     {
       "id": 7508,
@@ -6925,17 +6980,6 @@
       "relationName": "三分之地"
     },
     {
-      "id": 7074,
-      "name": "唤醒",
-      "type": 2,
-      "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/dfc34fb8b1bab312591e6719b8516565.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/dfc34fb8b1bab312591e6719b8516565.png",
-      "desc": "指定1名英雄，触发其登场效果。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
       "id": 7506,
       "name": "河洛征召令",
       "type": 2,
@@ -6945,17 +6989,6 @@
       "desc": "获得2张【河洛】英雄牌。",
       "relationId": 319,
       "relationName": "河洛"
-    },
-    {
-      "id": 7541,
-      "name": "跳级",
-      "type": 2,
-      "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/83d0e0bae8ad9a7eecbf593ad2ae62f1.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/83d0e0bae8ad9a7eecbf593ad2ae62f1.png",
-      "desc": "使1名英雄夺取阿科米亚核心至多5级。",
-      "relationId": 314,
-      "relationName": "日落海"
     },
     {
       "id": 7501,
@@ -6969,35 +7002,24 @@
       "relationName": "日落海"
     },
     {
-      "id": 7548,
-      "name": "建木征召令",
+      "id": 7032,
+      "name": "照影",
       "type": 2,
       "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/79f2e82e9f13e5df9e616264fd198d4f.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/c2b9ccb268a90bdd30fdf5f48488019b.png",
-      "desc": "获得2张【建木】英雄牌。",
-      "relationId": 322,
-      "relationName": "建木"
-    },
-    {
-      "id": 7088,
-      "name": "超级补贴",
-      "type": 2,
-      "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/a4b2e4d9ebadf72b2b39a4d3eb10c7b7.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/a4b2e4d9ebadf72b2b39a4d3eb10c7b7.png",
-      "desc": "获得4次免费刷新。",
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/2fa2b7b163ec21a5e2d047cda69ff1f5.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/2fa2b7b163ec21a5e2d047cda69ff1f5.png",
+      "desc": "随机获得1张场上英雄牌。",
       "relationId": 0,
       "relationName": "通用"
     },
     {
-      "id": 7546,
-      "name": "灵魂回响",
+      "id": 7547,
+      "name": "灵火之力",
       "type": 2,
-      "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/4aff19478cd2d387636c56ebe4d80e2b.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/5e92bb987ae7694c514625a9ffea0c56.png",
-      "desc": "随机获得1名拥有夺取的英雄。",
+      "quality": 4,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/3348cd8090528a2c2d908bb806315ce5.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/26c3a64adf29ce698f72405f3a83f181.png",
+      "desc": "指定1名英雄等级+ 3。本局对战每使用过2次，此等级额外+1。",
       "relationId": 322,
       "relationName": "建木"
     },
@@ -7013,48 +7035,26 @@
       "relationName": "无阵营"
     },
     {
-      "id": 7066,
-      "name": "扶倾济弱",
+      "id": 7081,
+      "name": "武装重构",
       "type": 2,
       "quality": 4,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/4ade85faeb760cad19351d421354953e.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/4ade85faeb760cad19351d421354953e.png",
-      "desc": "使场上等级最低（临时等级除外）的英雄提升10级。",
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/28ae7d274ee98514269166561bc5f373.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/28ae7d274ee98514269166561bc5f373.png",
+      "desc": "指定1名英雄，摧毁其所有装备，随机获得对应数量+1的基础装备。",
       "relationId": 0,
       "relationName": "通用"
     },
     {
-      "id": 7549,
-      "name": "真火之力",
+      "id": 313014,
+      "name": "高阶演练战术",
       "type": 2,
       "quality": 4,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/1de356d11c7b11c3ef078e4b8a7ba46a.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/42302b52d107281c1b63bd2958a033f5.png",
-      "desc": "指定1名英雄等级+ 3。本局对战每使用过1次，此等级额外+1。",
-      "relationId": 322,
-      "relationName": "建木"
-    },
-    {
-      "id": 7551,
-      "name": "灵光集市",
-      "type": 2,
-      "quality": 4,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/29a6fd16c4e851f3a726f95d231e1703.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/51502b11912dffd259a14f932b371c69.png",
-      "desc": "将商店内的卡牌随机替换为效果牌。",
-      "relationId": 307,
-      "relationName": "无阵营"
-    },
-    {
-      "id": 7540,
-      "name": "乱世",
-      "type": 2,
-      "quality": 4,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/f37adb9b487c03555faf2b24e0691416.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/f37adb9b487c03555faf2b24e0691416.png",
-      "desc": "卡牌3选1（登场英雄牌）。",
-      "relationId": 309,
-      "relationName": "三分之地"
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/73449f08bf864e1334af9e54abdb220f.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/28202476bc7fb1808e3180be2ceaa0c7.png",
+      "desc": "转瞬\n所有英雄等级+2。",
+      "relationId": 320,
+      "relationName": "逐鹿"
     },
     {
       "id": 7503,
@@ -7079,26 +7079,37 @@
       "relationName": "逐鹿"
     },
     {
-      "id": 7081,
-      "name": "武装重构",
+      "id": 313010,
+      "name": "高阶招募战术",
       "type": 2,
       "quality": 4,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/28ae7d274ee98514269166561bc5f373.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/28ae7d274ee98514269166561bc5f373.png",
-      "desc": "指定1名英雄，摧毁其所有装备，随机获得对应数量+1的基础装备。",
-      "relationId": 0,
-      "relationName": "通用"
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/bf349ec7dcadea09ec9f9383fc35d30f.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/a912cc87b6d778546ecad81a96a82373.png",
+      "desc": "转瞬\n3选1【逐鹿】英雄牌。",
+      "relationId": 320,
+      "relationName": "逐鹿"
     },
     {
-      "id": 7077,
-      "name": "常规武器",
+      "id": 313009,
+      "name": "高阶特训战术",
       "type": 2,
       "quality": 4,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/1073a179abd83bb484e3844088692a04.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/1073a179abd83bb484e3844088692a04.png",
-      "desc": "随机获得1张基础装备牌。",
-      "relationId": 0,
-      "relationName": "通用"
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/f4cebbcad5c1e88394cb0bbf705ef08a.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/e75acb811b9d2a721ce63429069ee096.png",
+      "desc": "转瞬\n指定1名英雄等级+8。",
+      "relationId": 320,
+      "relationName": "逐鹿"
+    },
+    {
+      "id": 313008,
+      "name": "高阶援护战术",
+      "type": 2,
+      "quality": 4,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/5c2639bef08a2f298a3b5291235cd630.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/f0d0f9bcd021bbd9c26710a07ba70b0e.png",
+      "desc": "转瞬\n全体【逐鹿】英雄本回合获得100（+50×战术牌打出次数，当前：150）点护盾。",
+      "relationId": 320,
+      "relationName": "逐鹿"
     },
     {
       "id": 7054,
@@ -7108,6 +7119,17 @@
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/628e059b53e35fc38aae263794c4c6fd.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/628e059b53e35fc38aae263794c4c6fd.png",
       "desc": "卡牌3选1（4阶英雄牌）。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7066,
+      "name": "扶倾济弱",
+      "type": 2,
+      "quality": 4,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/4ade85faeb760cad19351d421354953e.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/4ade85faeb760cad19351d421354953e.png",
+      "desc": "使场上等级最低（临时等级除外）的英雄提升10级。",
       "relationId": 0,
       "relationName": "通用"
     },
@@ -7123,48 +7145,26 @@
       "relationName": "无阵营"
     },
     {
-      "id": 313008,
-      "name": "高阶援护战术",
+      "id": 7077,
+      "name": "常规武器",
       "type": 2,
       "quality": 4,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/5c2639bef08a2f298a3b5291235cd630.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/f0d0f9bcd021bbd9c26710a07ba70b0e.png",
-      "desc": "转瞬\n全体【逐鹿】英雄本回合获得100（+50×战术牌打出次数，当前：150）点护盾。",
-      "relationId": 320,
-      "relationName": "逐鹿"
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/1073a179abd83bb484e3844088692a04.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/1073a179abd83bb484e3844088692a04.png",
+      "desc": "随机获得1张基础装备牌。",
+      "relationId": 0,
+      "relationName": "通用"
     },
     {
-      "id": 7547,
-      "name": "灵火之力",
+      "id": 7551,
+      "name": "灵光集市",
       "type": 2,
       "quality": 4,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/3348cd8090528a2c2d908bb806315ce5.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/26c3a64adf29ce698f72405f3a83f181.png",
-      "desc": "指定1名英雄等级+ 3。本局对战每使用过2次，此等级额外+1。",
-      "relationId": 322,
-      "relationName": "建木"
-    },
-    {
-      "id": 313010,
-      "name": "高阶招募战术",
-      "type": 2,
-      "quality": 4,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/bf349ec7dcadea09ec9f9383fc35d30f.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/a912cc87b6d778546ecad81a96a82373.png",
-      "desc": "转瞬\n3选1【逐鹿】英雄牌。",
-      "relationId": 320,
-      "relationName": "逐鹿"
-    },
-    {
-      "id": 7545,
-      "name": "魂附武装",
-      "type": 2,
-      "quality": 4,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/86cfe6ae5a798309329ccb4beb30e5f8.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/dd9be33f2f12639096e0834d15abd405.png",
-      "desc": "指定1名建木英雄移除，使其变为【幻形法器】，若目标觉醒，则变为【幻形法器 · 觉醒】。",
-      "relationId": 322,
-      "relationName": "建木"
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/29a6fd16c4e851f3a726f95d231e1703.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/51502b11912dffd259a14f932b371c69.png",
+      "desc": "将商店内的卡牌随机替换为效果牌。",
+      "relationId": 307,
+      "relationName": "无阵营"
     },
     {
       "id": 7514,
@@ -7200,15 +7200,15 @@
       "relationName": "大河流域"
     },
     {
-      "id": 7538,
-      "name": "战前宣誓",
+      "id": 7549,
+      "name": "真火之力",
       "type": 2,
       "quality": 4,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/d80b85da99e731d119585b24f410cee8.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/d80b85da99e731d119585b24f410cee8.png",
-      "desc": "指定1名英雄，获得自身品阶×3的临时等级。",
-      "relationId": 319,
-      "relationName": "河洛"
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/1de356d11c7b11c3ef078e4b8a7ba46a.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/42302b52d107281c1b63bd2958a033f5.png",
+      "desc": "指定1名英雄等级+ 3。本局对战每使用过1次，此等级额外+1。",
+      "relationId": 322,
+      "relationName": "建木"
     },
     {
       "id": 7521,
@@ -7222,26 +7222,26 @@
       "relationName": "无阵营"
     },
     {
-      "id": 313014,
-      "name": "高阶演练战术",
+      "id": 7545,
+      "name": "魂附武装",
       "type": 2,
       "quality": 4,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/73449f08bf864e1334af9e54abdb220f.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/28202476bc7fb1808e3180be2ceaa0c7.png",
-      "desc": "转瞬\n所有英雄等级+2。",
-      "relationId": 320,
-      "relationName": "逐鹿"
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/86cfe6ae5a798309329ccb4beb30e5f8.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/dd9be33f2f12639096e0834d15abd405.png",
+      "desc": "指定1名非神性【建木】英雄，将其移除并转化为【幻形法器】。若目标已觉醒，则转化为【幻形法器 · 觉醒】（仅【建木】英雄可穿戴）。",
+      "relationId": 322,
+      "relationName": "建木"
     },
     {
-      "id": 313009,
-      "name": "高阶特训战术",
+      "id": 7540,
+      "name": "乱世",
       "type": 2,
       "quality": 4,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/f4cebbcad5c1e88394cb0bbf705ef08a.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/e75acb811b9d2a721ce63429069ee096.png",
-      "desc": "转瞬\n指定1名英雄等级+8。",
-      "relationId": 320,
-      "relationName": "逐鹿"
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/f37adb9b487c03555faf2b24e0691416.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/f37adb9b487c03555faf2b24e0691416.png",
+      "desc": "卡牌3选1（登场英雄牌）。",
+      "relationId": 309,
+      "relationName": "三分之地"
     },
     {
       "id": 7525,
@@ -7266,6 +7266,17 @@
       "relationName": "日落海"
     },
     {
+      "id": 7538,
+      "name": "战前宣誓",
+      "type": 2,
+      "quality": 4,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/d80b85da99e731d119585b24f410cee8.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/d80b85da99e731d119585b24f410cee8.png",
+      "desc": "指定1名英雄，获得自身品阶×3的临时等级。",
+      "relationId": 319,
+      "relationName": "河洛"
+    },
+    {
       "id": 7536,
       "name": "夺取之术",
       "type": 2,
@@ -7277,26 +7288,37 @@
       "relationName": "无阵营"
     },
     {
-      "id": 7079,
-      "name": "集体唤醒",
+      "id": 7076,
+      "name": "有福同享",
       "type": 2,
       "quality": 5,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/aaddadfb15da9f488a59170153e5cef0.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/aaddadfb15da9f488a59170153e5cef0.png",
-      "desc": "立即触发所有英雄的登场效果。",
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/6bad127ffe7f5cbc8d149e9cb8eb68ce.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/6bad127ffe7f5cbc8d149e9cb8eb68ce.png",
+      "desc": "指定1名英雄，场上和其品阶相同的英雄等级+4。",
       "relationId": 0,
       "relationName": "通用"
     },
     {
-      "id": 7082,
-      "name": "精选武装",
+      "id": 7055,
+      "name": "5阶英雄兑换券",
       "type": 2,
       "quality": 5,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/544607b8424723bea80ea56aab04b7b2.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/544607b8424723bea80ea56aab04b7b2.png",
-      "desc": "卡牌4选1（基础装备牌）。",
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/e8d4452bd61ef89d2306532a236e3809.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/e8d4452bd61ef89d2306532a236e3809.png",
+      "desc": "卡牌3选1（5阶英雄牌）。",
       "relationId": 0,
       "relationName": "通用"
+    },
+    {
+      "id": 7555,
+      "name": "八方来财",
+      "type": 2,
+      "quality": 5,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/4af2b1ac3e0fafa37654679153b58f9d.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/e0cd6d5eba0d6f1890ff19ff9e08bd2c.png",
+      "desc": "随机获得6枚不同类型的古币。",
+      "relationId": 319,
+      "relationName": "河洛"
     },
     {
       "id": 7531,
@@ -7310,6 +7332,17 @@
       "relationName": "逐鹿"
     },
     {
+      "id": 7089,
+      "name": "武装分解",
+      "type": 2,
+      "quality": 5,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/345e689578d30a781362026229bcca4a.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/345e689578d30a781362026229bcca4a.png",
+      "desc": "指定1名英雄，摧毁其所有装备。\n摧毁0/1/2/3/4件时，分别获得2能量、7能量、妙音、珍品宝箱、珍品宝库。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
       "id": 7530,
       "name": "久经沙场",
       "type": 2,
@@ -7319,28 +7352,6 @@
       "desc": "指定1名已觉醒的【逐鹿】英雄，获得1张该英雄牌。",
       "relationId": 320,
       "relationName": "逐鹿"
-    },
-    {
-      "id": 7522,
-      "name": "5阶英雄",
-      "type": 2,
-      "quality": 5,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/e8d4452bd61ef89d2306532a236e3809.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/e8d4452bd61ef89d2306532a236e3809.png",
-      "desc": "获得2张5阶英雄牌。",
-      "relationId": 307,
-      "relationName": "无阵营"
-    },
-    {
-      "id": 7090,
-      "name": "珍品宝箱",
-      "type": 2,
-      "quality": 5,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/2e54b2645ec99c2885e2e3d740863514.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/161b89b026e2be37b0cdfc409cf89cd9.png",
-      "desc": "卡牌3选1（特殊装备或天赋装备）。",
-      "relationId": 0,
-      "relationName": "通用"
     },
     {
       "id": 7539,
@@ -7365,15 +7376,37 @@
       "relationName": "三分之地"
     },
     {
-      "id": 7555,
-      "name": "八方来财",
+      "id": 7090,
+      "name": "珍品宝箱",
       "type": 2,
       "quality": 5,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/4af2b1ac3e0fafa37654679153b58f9d.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/e0cd6d5eba0d6f1890ff19ff9e08bd2c.png",
-      "desc": "随机获得6枚不同类型的古币。",
-      "relationId": 319,
-      "relationName": "河洛"
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/2e54b2645ec99c2885e2e3d740863514.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/161b89b026e2be37b0cdfc409cf89cd9.png",
+      "desc": "卡牌3选1（特殊装备或天赋装备）。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7522,
+      "name": "5阶英雄",
+      "type": 2,
+      "quality": 5,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/e8d4452bd61ef89d2306532a236e3809.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/e8d4452bd61ef89d2306532a236e3809.png",
+      "desc": "获得2张5阶英雄牌。",
+      "relationId": 307,
+      "relationName": "无阵营"
+    },
+    {
+      "id": 313012,
+      "name": "高阶推演战术",
+      "type": 2,
+      "quality": 5,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/6b4da12bda75c299f1519847a6bab7e6.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/6b4da12bda75c299f1519847a6bab7e6.png",
+      "desc": "转瞬\n指定1名【逐鹿】英雄，使其本回合法力值上限{推演高级战术:-10}（每次使用此牌都会提升效果，上限40点）。",
+      "relationId": 320,
+      "relationName": "逐鹿"
     },
     {
       "id": 7096,
@@ -7409,17 +7442,6 @@
       "relationName": "无阵营"
     },
     {
-      "id": 7055,
-      "name": "5阶英雄兑换券",
-      "type": 2,
-      "quality": 5,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/e8d4452bd61ef89d2306532a236e3809.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/e8d4452bd61ef89d2306532a236e3809.png",
-      "desc": "卡牌3选1（5阶英雄牌）。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
       "id": 7064,
       "name": "求贤",
       "type": 2,
@@ -7427,17 +7449,6 @@
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/190e344cc2f7996f5c69c18d00df7791.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/190e344cc2f7996f5c69c18d00df7791.png",
       "desc": "指定1名英雄，发现与其同阵营的3张英雄牌，从中选择1张。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
-      "id": 7089,
-      "name": "武装分解",
-      "type": 2,
-      "quality": 5,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/345e689578d30a781362026229bcca4a.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/345e689578d30a781362026229bcca4a.png",
-      "desc": "指定1名英雄，摧毁其所有装备。\n摧毁0/1/2/3/4件时，分别获得2能量、7能量、妙音、珍品宝箱、珍品宝库。",
       "relationId": 0,
       "relationName": "通用"
     },
@@ -7464,28 +7475,6 @@
       "relationName": "大河流域"
     },
     {
-      "id": 313012,
-      "name": "高阶推演战术",
-      "type": 2,
-      "quality": 5,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/6b4da12bda75c299f1519847a6bab7e6.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/6b4da12bda75c299f1519847a6bab7e6.png",
-      "desc": "转瞬\n指定1名【逐鹿】英雄，使其本回合法力值上限{推演高级战术:-10}（每次使用此牌都会提升效果，上限40点）。",
-      "relationId": 320,
-      "relationName": "逐鹿"
-    },
-    {
-      "id": 7076,
-      "name": "有福同享",
-      "type": 2,
-      "quality": 5,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/6bad127ffe7f5cbc8d149e9cb8eb68ce.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/6bad127ffe7f5cbc8d149e9cb8eb68ce.png",
-      "desc": "指定1名英雄，场上和其品阶相同的英雄等级+4。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
       "id": 10403,
       "name": "开局狂飙",
       "type": 2,
@@ -7508,6 +7497,28 @@
       "relationName": "通用"
     },
     {
+      "id": 7082,
+      "name": "精选武装",
+      "type": 2,
+      "quality": 5,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/544607b8424723bea80ea56aab04b7b2.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/544607b8424723bea80ea56aab04b7b2.png",
+      "desc": "卡牌4选1（基础装备牌）。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7079,
+      "name": "集体唤醒",
+      "type": 2,
+      "quality": 5,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/aaddadfb15da9f488a59170153e5cef0.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/aaddadfb15da9f488a59170153e5cef0.png",
+      "desc": "立即触发所有英雄的登场效果。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
       "id": 7080,
       "name": "全军动员",
       "type": 2,
@@ -7515,138 +7526,6 @@
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/194c2339eebfeeb6e29f46b9b42ce140.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/194c2339eebfeeb6e29f46b9b42ce140.png",
       "desc": "立即触发所有英雄的整备效果。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
-      "id": 7127,
-      "name": "天命轮转",
-      "type": 2,
-      "quality": 6,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/da33a1aff9f4163b30c8c20f4777add3.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/1aef891c4d07d0353f561c8e67e9d55d.png",
-      "desc": "指定1名英雄与场上等级最高的英雄交换等级（不包括临时等级），该英雄等级额外+15。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
-      "id": 7107,
-      "name": "众星闪耀",
-      "type": 2,
-      "quality": 6,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/68e0177cb02550c2b0246df7ad2f13b0.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/68e0177cb02550c2b0246df7ad2f13b0.png",
-      "desc": "全体己方英雄等级+10。每持有一回合，此效果增强5级。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
-      "id": 7116,
-      "name": "能量超新星",
-      "type": 2,
-      "quality": 6,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/885707bdddd74bbb7bd7ddbffa5d5e54.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/885707bdddd74bbb7bd7ddbffa5d5e54.png",
-      "desc": "随机获得10-20能量。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
-      "id": 7120,
-      "name": "扶摇直上",
-      "type": 2,
-      "quality": 6,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/dd93aa733559c1f56cb35b2df8ad71ad.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/dd93aa733559c1f56cb35b2df8ad71ad.png",
-      "desc": "棋手等级提升1。如果已满级，改为获得10能量。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
-      "id": 10404,
-      "name": "众星拱月",
-      "type": 2,
-      "quality": 6,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/2eb686dc9f54a1ac0148f3a34c4a4d0b.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/2eb686dc9f54a1ac0148f3a34c4a4d0b.png",
-      "desc": "指定1名英雄，夺取其他己方英雄。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
-      "id": 7115,
-      "name": "一线生机",
-      "type": 2,
-      "quality": 6,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/90982b2739fd28b0c9846c03429af0de.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/90982b2739fd28b0c9846c03429af0de.png",
-      "desc": "获得2张名刀·司命。你的棋手生命值本局第一次降至0时，不会被淘汰，并保留1棋手生命值。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
-      "id": 7113,
-      "name": "化铁为金",
-      "type": 2,
-      "quality": 6,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/f130abc4d58e7948c44545a0b18168c5.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/f130abc4d58e7948c44545a0b18168c5.png",
-      "desc": "指定1名1～4阶英雄，随机变为不在场的5阶英雄并觉醒，等级变为原等级+30（包括临时等级）。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
-      "id": 7112,
-      "name": "绝处逢生",
-      "type": 2,
-      "quality": 6,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/ed990e9655d9dbaab2997e63153d1758.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/ed990e9655d9dbaab2997e63153d1758.png",
-      "desc": "棋手生命值变为1，随机获得10张效果牌。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
-      "id": 7111,
-      "name": "呼风唤雨",
-      "type": 2,
-      "quality": 6,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/4da5484797e3a76a94f757e10c9f6649.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/4da5484797e3a76a94f757e10c9f6649.png",
-      "desc": "随机获得4张5阶效果牌。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
-      "id": 7109,
-      "name": "军械库",
-      "type": 2,
-      "quality": 6,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/5fd99d2ef010d73f55fc019471a6b63d.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/5fd99d2ef010d73f55fc019471a6b63d.png",
-      "desc": "随机获得3张基础装备牌。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
-      "id": 7108,
-      "name": "神兵天降",
-      "type": 2,
-      "quality": 6,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/f941c721e24dec33ee2fd7abfd350efc.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/f941c721e24dec33ee2fd7abfd350efc.png",
-      "desc": "获得4张5阶英雄兑换券。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
-      "id": 7084,
-      "name": "展翅腾飞",
-      "type": 2,
-      "quality": 6,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/996f0f4ebea84fa8592270134b04f9b2.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/996f0f4ebea84fa8592270134b04f9b2.png",
-      "desc": "本回合刷新商店不消耗能量。",
       "relationId": 0,
       "relationName": "通用"
     },
@@ -7662,24 +7541,13 @@
       "relationName": "通用"
     },
     {
-      "id": 7105,
-      "name": "四人同行",
+      "id": 7122,
+      "name": "沧海拾遗",
       "type": 2,
       "quality": 6,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/fc9c3c78be1b3ccb84084fa2d9c2329f.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/fc9c3c78be1b3ccb84084fa2d9c2329f.png",
-      "desc": "3-5阶英雄牌5选1，并将选中的卡牌一分为四。",
-      "relationId": 0,
-      "relationName": "通用"
-    },
-    {
-      "id": 7104,
-      "name": "超级复印机",
-      "type": 2,
-      "quality": 6,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/aa571f8eaff1a05fe85cbf0086aa390f.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/aa571f8eaff1a05fe85cbf0086aa390f.png",
-      "desc": "随机获得3张相同的场上英雄牌。",
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/290e66238d6f470a5f327ea15757b7ec.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/290e66238d6f470a5f327ea15757b7ec.png",
+      "desc": "随机获得1张其他6阶效果牌。",
       "relationId": 0,
       "relationName": "通用"
     },
@@ -7695,6 +7563,39 @@
       "relationName": "通用"
     },
     {
+      "id": 7104,
+      "name": "超级复印机",
+      "type": 2,
+      "quality": 6,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/aa571f8eaff1a05fe85cbf0086aa390f.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/aa571f8eaff1a05fe85cbf0086aa390f.png",
+      "desc": "随机获得3张相同的场上英雄牌。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 10404,
+      "name": "众星拱月",
+      "type": 2,
+      "quality": 6,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/2eb686dc9f54a1ac0148f3a34c4a4d0b.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/2eb686dc9f54a1ac0148f3a34c4a4d0b.png",
+      "desc": "指定1名英雄，夺取其他己方英雄。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7128,
+      "name": "血脉同辉",
+      "type": 2,
+      "quality": 6,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/21331c72265d1306ba68c12f18efc602.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/2f8552270825d9b185ae5edf80278dc8.png",
+      "desc": "根据场上阵容获得5张阵营效果牌。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
       "id": 7121,
       "name": "新生力量",
       "type": 2,
@@ -7706,13 +7607,24 @@
       "relationName": "通用"
     },
     {
-      "id": 7122,
-      "name": "沧海拾遗",
+      "id": 7116,
+      "name": "能量超新星",
       "type": 2,
       "quality": 6,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/290e66238d6f470a5f327ea15757b7ec.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/290e66238d6f470a5f327ea15757b7ec.png",
-      "desc": "随机获得1张其他6阶效果牌。",
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/885707bdddd74bbb7bd7ddbffa5d5e54.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/885707bdddd74bbb7bd7ddbffa5d5e54.png",
+      "desc": "随机获得10-20能量。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7105,
+      "name": "四人同行",
+      "type": 2,
+      "quality": 6,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/fc9c3c78be1b3ccb84084fa2d9c2329f.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/fc9c3c78be1b3ccb84084fa2d9c2329f.png",
+      "desc": "3-5阶英雄牌5选1，并将选中的卡牌一分为四。",
       "relationId": 0,
       "relationName": "通用"
     },
@@ -7724,6 +7636,39 @@
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/4491d69de3282b0ba0881b3e684640be.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/eb805dcb66838a7462c3b6ec05e814ea.png",
       "desc": "获得3张妙音（妙音：指定1名英雄，使其觉醒进度+1）。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7084,
+      "name": "展翅腾飞",
+      "type": 2,
+      "quality": 6,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/996f0f4ebea84fa8592270134b04f9b2.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/996f0f4ebea84fa8592270134b04f9b2.png",
+      "desc": "本回合刷新商店不消耗能量。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7120,
+      "name": "扶摇直上",
+      "type": 2,
+      "quality": 6,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/dd93aa733559c1f56cb35b2df8ad71ad.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/dd93aa733559c1f56cb35b2df8ad71ad.png",
+      "desc": "棋手等级提升1。如果已满级，改为获得10能量。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7115,
+      "name": "一线生机",
+      "type": 2,
+      "quality": 6,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/90982b2739fd28b0c9846c03429af0de.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/90982b2739fd28b0c9846c03429af0de.png",
+      "desc": "获得2张名刀·司命。你的棋手生命值本局第一次降至0时，不会被淘汰，并保留1棋手生命值。",
       "relationId": 0,
       "relationName": "通用"
     },
@@ -7750,13 +7695,79 @@
       "relationName": "通用"
     },
     {
-      "id": 7128,
-      "name": "血脉同辉",
+      "id": 7127,
+      "name": "天命轮转",
       "type": 2,
       "quality": 6,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/21331c72265d1306ba68c12f18efc602.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/2f8552270825d9b185ae5edf80278dc8.png",
-      "desc": "根据场上阵容获得5张阵营效果牌。",
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/da33a1aff9f4163b30c8c20f4777add3.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/1aef891c4d07d0353f561c8e67e9d55d.png",
+      "desc": "指定1名英雄与场上等级最高的英雄交换等级（不包括临时等级），该英雄等级额外+15。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7107,
+      "name": "众星闪耀",
+      "type": 2,
+      "quality": 6,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/68e0177cb02550c2b0246df7ad2f13b0.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/68e0177cb02550c2b0246df7ad2f13b0.png",
+      "desc": "全体己方英雄等级+10。每持有一回合，此效果增强5级。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7108,
+      "name": "神兵天降",
+      "type": 2,
+      "quality": 6,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/f941c721e24dec33ee2fd7abfd350efc.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/f941c721e24dec33ee2fd7abfd350efc.png",
+      "desc": "获得4张5阶英雄兑换券。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7109,
+      "name": "军械库",
+      "type": 2,
+      "quality": 6,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/5fd99d2ef010d73f55fc019471a6b63d.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/5fd99d2ef010d73f55fc019471a6b63d.png",
+      "desc": "随机获得3张基础装备牌。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7113,
+      "name": "化铁为金",
+      "type": 2,
+      "quality": 6,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/f130abc4d58e7948c44545a0b18168c5.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/f130abc4d58e7948c44545a0b18168c5.png",
+      "desc": "指定1名1～4阶英雄，随机变为不在场的5阶英雄并觉醒，等级变为原等级+30（包括临时等级）。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7111,
+      "name": "呼风唤雨",
+      "type": 2,
+      "quality": 6,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/4da5484797e3a76a94f757e10c9f6649.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/4da5484797e3a76a94f757e10c9f6649.png",
+      "desc": "随机获得4张5阶效果牌。",
+      "relationId": 0,
+      "relationName": "通用"
+    },
+    {
+      "id": 7112,
+      "name": "绝处逢生",
+      "type": 2,
+      "quality": 6,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/ed990e9655d9dbaab2997e63153d1758.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/ed990e9655d9dbaab2997e63153d1758.png",
+      "desc": "棋手生命值变为1，随机获得10张效果牌。",
       "relationId": 0,
       "relationName": "通用"
     }

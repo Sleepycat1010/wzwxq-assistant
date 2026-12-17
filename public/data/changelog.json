@@ -1,5 +1,60 @@
 [
   {
+    "version": "2026-12-17",
+    "date": "2026-12-17",
+    "title": "官方数据更新",
+    "summary": {
+      "added": {
+        "effectCards": 1
+      },
+      "removed": {},
+      "changed": {
+        "heroes": 1,
+        "effectCards": 1,
+        "talents": 2,
+        "lords": 1
+      }
+    },
+    "changes": [
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "女娲",
+        "id": "1791"
+      },
+      {
+        "cat": "effectCards",
+        "type": "added",
+        "name": "武装之力",
+        "id": "7533"
+      },
+      {
+        "cat": "effectCards",
+        "type": "changed",
+        "name": "魂附武装",
+        "id": "7545"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "多彩古币",
+        "id": "636201"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "坚不可摧",
+        "id": "636512"
+      },
+      {
+        "cat": "lords",
+        "type": "changed",
+        "name": "嬴律",
+        "id": "43"
+      }
+    ]
+  },
+  {
     "kind": "announcement",
     "version": "v2.1.1",
     "date": "2026-12-16",
