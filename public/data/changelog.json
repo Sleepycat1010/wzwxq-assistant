@@ -1,5 +1,64 @@
 [
   {
+    "version": "2026-12-24",
+    "date": "2026-12-24",
+    "title": "官方数据更新",
+    "summary": {
+      "added": {},
+      "removed": {},
+      "changed": {
+        "heroes": 1,
+        "equipments": 1,
+        "effectCards": 1,
+        "talents": 4
+      }
+    },
+    "changes": [
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "桑启",
+        "id": "5341"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "机关匣",
+        "id": "7542"
+      },
+      {
+        "cat": "effectCards",
+        "type": "changed",
+        "name": "烽火令",
+        "id": "7093"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "乐善好施",
+        "id": "636304"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "擂台猛虎",
+        "id": "636312"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "锦囊妙计",
+        "id": "636314"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "零钱兑换",
+        "id": "636215"
+      }
+    ]
+  },
+  {
     "kind": "announcement",
     "version": "v2.2.1",
     "date": "2026-12-23",

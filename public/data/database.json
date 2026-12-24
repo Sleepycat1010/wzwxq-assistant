@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-23T23:43:20.066Z",
+    "fetchedAt": "2026-12-24T23:27:20.270Z",
     "source": "腾讯王者万象棋官方 CDN（营地/官网）",
     "sourceUrls": {
       "heroes": "https://game.gtimg.cn/images/amside/ide_timer/589094_oscard_new_1.js",
@@ -211,7 +211,7 @@
       "quality": 1,
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_cardhero_kamian_auto/b6cff835b12578844971e4c4d6c55003.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_hero_touxiang_auto/65eb365afc27e5fb8e58ea834aaf233a.png",
-      "desc": "凯旋：随机抽取1张转瞬英雄牌。",
+      "desc": "凯旋：根据棋手等级，获得1份奖励（{bool_ResCardInfoDataBin_5341_53411_0:1能量|转瞬英雄牌}）。",
       "relationId": 307,
       "relationName": "无阵营",
       "cost": 3,
@@ -219,7 +219,7 @@
       "evolution": {
         "name": "桑启",
         "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_cardhero_kamian_auto/b6cff835b12578844971e4c4d6c55003.png",
-        "desc": "凯旋：随机抽取2张转瞬英雄牌。"
+        "desc": "凯旋：根据棋手等级，获得2份奖励（{bool_ResCardInfoDataBin_5341_53411_0:1能量|转瞬英雄牌}）。"
       },
       "relatedCards": []
     },
@@ -658,8 +658,8 @@
         "desc": "召唤单位获得 6临时等级。\n整备：该临时等级及阿科米亚核心等级额外+3，触发2次。"
       },
       "relatedCards": [
-        "巨像",
-        "升格"
+        "升格",
+        "巨像"
       ]
     },
     {
@@ -699,10 +699,10 @@
         "desc": "夺取\n开团：场上每有1名已觉醒英雄，攻击速度+40%。"
       },
       "relatedCards": [
+        "摄人心魄",
         "控魂",
-        "共装",
         "旋刃",
-        "摄人心魄"
+        "共装"
       ]
     },
     {
@@ -802,8 +802,8 @@
       },
       "relatedCards": [
         "指鹿为马",
-        "巨像",
-        "升格"
+        "升格",
+        "巨像"
       ]
     },
     {
@@ -843,8 +843,8 @@
         "desc": "夺取\n开团：指定【建木】英雄，获得猪八戒60%的生命值上限。"
       },
       "relatedCards": [
-        "控魂",
-        "摄人心魄"
+        "摄人心魄",
+        "控魂"
       ]
     },
     {
@@ -865,8 +865,8 @@
         "desc": "闪现，夺取\n本回合己方每施加撕裂/冻结/灼烧效果3次，所有英雄等级永久+1。"
       },
       "relatedCards": [
-        "控魂",
-        "摄人心魄"
+        "摄人心魄",
+        "控魂"
       ]
     },
     {
@@ -1593,8 +1593,8 @@
       },
       "relatedCards": [
         "河洛来客",
-        "控魂",
-        "摄人心魄"
+        "摄人心魄",
+        "控魂"
       ]
     },
     {
@@ -1818,8 +1818,8 @@
         "desc": "闪现，夺取\n触发夺取效果时，指定的英雄等级+4，全体英雄等级+1。"
       },
       "relatedCards": [
-        "控魂",
-        "摄人心魄"
+        "摄人心魄",
+        "控魂"
       ]
     },
     {
@@ -3682,7 +3682,7 @@
       "quality": 2,
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/5cae30c6b79af06456b9458fa80ba446.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/5cae30c6b79af06456b9458fa80ba446.png",
-      "desc": "你的英雄触发登场效果时，随机2名【三分】英雄等级+2。",
+      "desc": "你的英雄触发登场效果时，随机3名【三分】英雄等级+1。",
       "relationId": 0,
       "relationName": "机甲"
     },
@@ -3726,7 +3726,7 @@
       "quality": 2,
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/ce747dae57195b75f427700d12b85c81.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/ce747dae57195b75f427700d12b85c81.png",
-      "desc": "获得1个猛虎擂台，擂台中的【三分】英雄获得30点物攻和法攻。每当敌人在擂台范围内被击败时，擂台永久额外提供10点物攻和法攻。每击败5次，擂台范围永久扩大1格（最多扩大3次）。",
+      "desc": "获得1个猛虎擂台，每当敌人在擂台范围内被击败时，擂台永久为【三分】英雄额外提供10点物攻和法攻。每击败5次，擂台范围永久扩大1格（最多扩大3次）。",
       "relationId": 0,
       "relationName": "机甲"
     },
@@ -3748,7 +3748,7 @@
       "quality": 2,
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/3c2cc90237812b54314b3d967483aee7.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/3c2cc90237812b54314b3d967483aee7.png",
-      "desc": "获得1张锦囊：使用后，本回合打出的登场英雄牌，会额外触发1次登场效果。",
+      "desc": "获得1张锦囊，棋手每次升级再获得1张。打出锦囊后，接下来打出的2张登场英雄牌，会额外触发1次登场效果。",
       "relationId": 0,
       "relationName": "机甲"
     },
@@ -4408,7 +4408,7 @@
       "quality": 3,
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/7ad5455a42af9f66f72a4aa4b0bc7ad5.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/7ad5455a42af9f66f72a4aa4b0bc7ad5.png",
-      "desc": "你获得的古币会自动兑换为2张无法提供等级的破损古币，精致古币则兑换为4张。",
+      "desc": "你获得的古币会自动兑换为2张无法提供等级的破损古币，精致古币则兑换为3张。",
       "relationId": 0,
       "relationName": "机甲"
     },
@@ -5697,7 +5697,7 @@
       "quality": 2,
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_equip_auto/80f71c1c52d2a123cfd6762fbfcd4e75.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_equip_auto/80f71c1c52d2a123cfd6762fbfcd4e75.png",
-      "desc": "可穿戴给【逐鹿】英雄，使其获得效果：战斗开始时，召唤2个拥有你等级最高英雄一半等级的“故障机器人”。",
+      "desc": "可叠穿。可穿戴给【逐鹿】英雄，使其获得效果：战斗开始时，召唤2个拥有你等级最高英雄一半等级的“故障机器人”。",
       "relationId": 307,
       "relationName": "无阵营"
     },
@@ -6513,7 +6513,7 @@
       "quality": 1,
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/c92f4d379bdb041770b62eafe8ca118d.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/4776356bf2b7e95dbfa5361f125463ca.png",
-      "desc": "指定1个位置，随机上阵1名等级为1的英雄。",
+      "desc": "指定1个位置，随机上阵1名英雄。",
       "relationId": 0,
       "relationName": "通用"
     },
