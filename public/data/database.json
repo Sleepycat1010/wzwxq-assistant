@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-31T00:27:34.827Z",
+    "fetchedAt": "2027-01-01T00:30:26.635Z",
     "source": "腾讯王者万象棋官方 CDN（营地/官网）",
     "sourceUrls": {
       "heroes": "https://game.gtimg.cn/images/amside/ide_timer/589094_oscard_new_1.js",
@@ -12,7 +12,7 @@
     },
     "counts": {
       "heroes": 98,
-      "talents": 295,
+      "talents": 298,
       "equipments": 100,
       "effectCards": 119,
       "lords": 22,
@@ -658,8 +658,8 @@
         "desc": "召唤单位获得 6临时等级。\n整备：该临时等级及阿科米亚核心等级额外+3，触发2次。"
       },
       "relatedCards": [
-        "升格",
-        "巨像"
+        "巨像",
+        "升格"
       ]
     },
     {
@@ -700,9 +700,9 @@
       },
       "relatedCards": [
         "旋刃",
-        "共装",
         "摄人心魄",
-        "控魂"
+        "控魂",
+        "共装"
       ]
     },
     {
@@ -801,9 +801,9 @@
         "desc": "牺牲：召唤4名与自身等级相同的玄雍士兵。"
       },
       "relatedCards": [
+        "巨像",
         "升格",
-        "指鹿为马",
-        "巨像"
+        "指鹿为马"
       ]
     },
     {
@@ -1192,7 +1192,7 @@
       "evolution": {
         "name": "杨戬",
         "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_cardhero_kamian_auto/f184099acf16aea2720cf5d92b9924ec.png",
-        "desc": "每当你获得8点能量，获得1张登天。（本回合还剩 8张）"
+        "desc": "每当你获得8点能量，获得1张登天。（本回合还剩 4张）"
       },
       "relatedCards": [
         "法相天威"
@@ -1807,7 +1807,7 @@
       "quality": 5,
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_cardhero_kamian_auto/f7fddedcab77ac76ef9442f2f1de0b48.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_hero_touxiang_auto/7b4805c194932738b402b64d93531c3b.png",
-      "desc": "闪现，夺取\n触发夺取效果时，指定的英雄等级+2，随机3名友方英雄等级+1。",
+      "desc": "闪现，夺取\n触发夺取效果时，自身等级+3，随机3名友方英雄等级+1。",
       "relationId": 322,
       "relationName": "建木",
       "cost": 3,
@@ -1815,7 +1815,7 @@
       "evolution": {
         "name": "齐天大圣·孙悟空",
         "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_cardhero_kamian_auto/f7fddedcab77ac76ef9442f2f1de0b48.png",
-        "desc": "闪现，夺取\n触发夺取效果时，指定的英雄等级+4，全体英雄等级+1。"
+        "desc": "闪现，夺取\n触发夺取效果时，自身等级+6，全体英雄等级+1。"
       },
       "relatedCards": [
         "摄人心魄",
@@ -2868,7 +2868,7 @@
       "quality": 2,
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/06ef53cdfabd535b247a969263bf17eb.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/06ef53cdfabd535b247a969263bf17eb.png",
-      "desc": "友方远程英雄攻击距离减半，获得20%物理和法术吸血、15物理和法术防御力。",
+      "desc": "友方远程英雄攻击距离减半，获得20%物理和法术吸血、5物理和法术防御力。",
       "relationId": 0,
       "relationName": "机甲"
     },
@@ -3709,13 +3709,13 @@
       "relationName": "机甲"
     },
     {
-      "id": 613002,
-      "name": "保持进步",
+      "id": 636516,
+      "name": "荆棘牢笼",
       "type": 6,
       "quality": 2,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/cdf3dcb365db0be2bbda64cee0449521.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/cdf3dcb365db0be2bbda64cee0449521.png",
-      "desc": "获得1张3阶英雄兑换券。回合开始时，获得1棋手经验。满级后，改为获得1能量。",
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/c096938d737bb43db4242679ddf8f150.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/c096938d737bb43db4242679ddf8f150.png",
+      "desc": "先知图腾获得额外效果：每5秒眩晕最远的1个敌人，持续2秒。如果敌人在眩晕期间阵亡，召唤1只与其等级相同的熊灵。",
       "relationId": 0,
       "relationName": "机甲"
     },
@@ -3726,18 +3726,18 @@
       "quality": 2,
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/ce747dae57195b75f427700d12b85c81.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/ce747dae57195b75f427700d12b85c81.png",
-      "desc": "获得1个猛虎擂台，每当敌人在擂台范围内被击败时，擂台永久为【三分】英雄额外提供10点物攻和法攻。每击败5次，擂台范围永久扩大1格（最多扩大3次）。",
+      "desc": "获得1个猛虎擂台，每当敌人在擂台范围内被击败时，擂台永久为范围内的【三分】英雄额外提供10点物攻和法攻。每击败5次，擂台范围永久扩大1格（最多扩大3次）。",
       "relationId": 0,
       "relationName": "机甲"
     },
     {
-      "id": 636516,
-      "name": "荆棘牢笼",
+      "id": 613002,
+      "name": "保持进步",
       "type": 6,
       "quality": 2,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/c096938d737bb43db4242679ddf8f150.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/c096938d737bb43db4242679ddf8f150.png",
-      "desc": "先知图腾获得额外效果：每5秒眩晕最远的1个敌人，持续2秒。如果敌人在眩晕期间阵亡，召唤1只与其等级相同的熊灵。",
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/cdf3dcb365db0be2bbda64cee0449521.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/cdf3dcb365db0be2bbda64cee0449521.png",
+      "desc": "获得1张3阶英雄兑换券。回合开始时，获得1棋手经验。满级后，改为获得1能量。",
       "relationId": 0,
       "relationName": "机甲"
     },
@@ -3841,13 +3841,13 @@
       "relationName": "机甲"
     },
     {
-      "id": 636309,
-      "name": "怒涛",
+      "id": 636313,
+      "name": "控制感应",
       "type": 6,
       "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/9b8d3eca48b558c746084788c24ffe1a.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/9b8d3eca48b558c746084788c24ffe1a.png",
-      "desc": "【三分】英雄获得牺牲：大乔灵体现身，对敌人施加1次巨型海浪打击。",
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/c002c0dd304e4440e750f4463a85e644.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/c002c0dd304e4440e750f4463a85e644.png",
+      "desc": "你的英雄施加控制效果时，你的【三分】英雄获得20点法术攻击力且临时等级+1。",
       "relationId": 0,
       "relationName": "机甲"
     },
@@ -4072,13 +4072,13 @@
       "relationName": "机甲"
     },
     {
-      "id": 636313,
-      "name": "控制感应",
+      "id": 636309,
+      "name": "怒涛",
       "type": 6,
       "quality": 3,
-      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/c002c0dd304e4440e750f4463a85e644.png",
-      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/c002c0dd304e4440e750f4463a85e644.png",
-      "desc": "你的英雄施加控制效果时，你的【三分】英雄获得20点法术攻击力且临时等级+1。",
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/9b8d3eca48b558c746084788c24ffe1a.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/9b8d3eca48b558c746084788c24ffe1a.png",
+      "desc": "【三分】英雄获得牺牲：大乔灵体现身，对敌人施加1次巨型海浪打击。",
       "relationId": 0,
       "relationName": "机甲"
     },
@@ -4134,6 +4134,39 @@
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/122724b6d9679c93b63ebb8130d85b66.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/122724b6d9679c93b63ebb8130d85b66.png",
       "desc": "战斗开始时，若你场上有至少3个阵营，全体英雄获得5×棋手等级的临时等级。",
+      "relationId": 0,
+      "relationName": "机甲"
+    },
+    {
+      "id": 636704,
+      "name": "分食",
+      "type": 6,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/b5348dc679f02a5535f0b88e93499f0b.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/b5348dc679f02a5535f0b88e93499f0b.png",
+      "desc": "获得【建木神殉】。每场战斗开始时，穿戴【建木神殉】的建木英雄临时被吞噬，所有夺取效果英雄获得其一半等级与神性装备。",
+      "relationId": 0,
+      "relationName": "机甲"
+    },
+    {
+      "id": 636707,
+      "name": "再创世",
+      "type": 6,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/97d504f541099d4152c2ff61b984b112.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/97d504f541099d4152c2ff61b984b112.png",
+      "desc": "获得1张盘古。战斗开始时，召唤1名盘古额外视为的阵营的5阶英雄，等级为该阵营总等级的35%。若盘古已觉醒，则在场友方英雄的每个阵营各召唤1名。",
+      "relationId": 0,
+      "relationName": "机甲"
+    },
+    {
+      "id": 636712,
+      "name": "伪神",
+      "type": 6,
+      "quality": 3,
+      "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/5e4b55e9386dd34e1014cb6eb2a83367.png",
+      "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/5e4b55e9386dd34e1014cb6eb2a83367.png",
+      "desc": "战斗开始时，女娲和盘古变为装备穿戴到距离最近的英雄身上，且将自身的等级临时添加给该英雄。",
       "relationId": 0,
       "relationName": "机甲"
     },
@@ -6357,7 +6390,7 @@
       "quality": 5,
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_equip_auto/c58a22ddb79d010b889ee791c1bc5e4c.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_equip_auto/c58a22ddb79d010b889ee791c1bc5e4c.png",
-      "desc": "敌方等级最高的两名英雄释放技能后5秒内无法恢复法力值，在此期间每0.5秒受到穿戴者20%法术攻击力的法术伤害。",
+      "desc": "敌方等级前两名的英雄释放技能后5秒内无法恢复法力值，在此期间每0.5秒受到穿戴者20%法术攻击力的法术伤害。",
       "relationId": 307,
       "relationName": "无阵营"
     },
@@ -7228,7 +7261,7 @@
       "quality": 4,
       "image": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_magic_auto/86cfe6ae5a798309329ccb4beb30e5f8.png",
       "thumb": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_squarehud_auto/dd9be33f2f12639096e0834d15abd405.png",
-      "desc": "指定1名非神性【建木】英雄，将其移除并转化为【幻形法器】。若目标已觉醒，则转化为【幻形法器 · 觉醒】（仅【建木】英雄可穿戴）。",
+      "desc": "指定1名非神性【建木】英雄，将其移除并转化为幻形法器。若目标已觉醒，则转化为幻形法器 · 觉醒（仅【建木】英雄可穿戴）。",
       "relationId": 322,
       "relationName": "建木"
     },

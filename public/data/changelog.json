@@ -1,5 +1,72 @@
 [
   {
+    "version": "2027-01-01",
+    "date": "2027-01-01",
+    "title": "官方数据更新",
+    "summary": {
+      "added": {
+        "talents": 3
+      },
+      "removed": {},
+      "changed": {
+        "heroes": 1,
+        "equipments": 1,
+        "effectCards": 1,
+        "talents": 2
+      }
+    },
+    "changes": [
+      {
+        "cat": "heroes",
+        "type": "changed",
+        "name": "齐天大圣·孙悟空",
+        "id": "1011671"
+      },
+      {
+        "cat": "equipments",
+        "type": "changed",
+        "name": "静谧之铃",
+        "id": "641009"
+      },
+      {
+        "cat": "effectCards",
+        "type": "changed",
+        "name": "魂附武装",
+        "id": "7545"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "分食",
+        "id": "636704"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "再创世",
+        "id": "636707"
+      },
+      {
+        "cat": "talents",
+        "type": "added",
+        "name": "伪神",
+        "id": "636712"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "近视眼",
+        "id": "634044"
+      },
+      {
+        "cat": "talents",
+        "type": "changed",
+        "name": "擂台猛虎",
+        "id": "636312"
+      }
+    ]
+  },
+  {
     "kind": "announcement",
     "version": "v2.3.1",
     "date": "2026-12-30",
